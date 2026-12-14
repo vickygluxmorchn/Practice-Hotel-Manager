@@ -1,0 +1,709 @@
+
+/* =====================================
+   LUXMOR RESTAURANT - ORDER MANAGEMENT
+===================================== */
+
+#root .admin-dashboard {
+  width: 100%;
+  min-width: 0;
+  color: #1c1c1c;
+}
+
+/* DASHBOARD HEADING */
+
+#root .admin-dashboard .dashboard-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+#root .admin-dashboard .eyebrow {
+  color: #1c1c1c;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin: 0 0 10px;
+}
+
+#root .dashboard-heading h1,
+#root .dashboard-heading h2 {
+  margin: 0 0 8px;
+  color: #1c1c1c;
+  font-family: Georgia, serif;
+  font-size: 28px;
+}
+
+#root .dashboard-heading p:not(.eyebrow) {
+  color: #1c1c1c;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* NEW ORDER BUTTON */
+
+#root .admin-dashboard .new-order-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 13px 20px;
+  background: linear-gradient(
+    135deg,
+    #e4c58d,
+    #b58a4c
+  );
+  border: 1px solid #d4af70;
+  border-radius: 9px;
+  color: #17120c;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+#root .admin-dashboard .new-order-btn:hover {
+  filter: brightness(1.12);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(212, 175, 112, 0.2);
+}
+
+#root .admin-dashboard .new-order-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* =====================================
+   STATISTICS CARDS
+===================================== */
+
+#root .admin-dashboard .stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 28px;
+}
+
+#root .admin-dashboard .stat-card {
+  min-width: 0;
+  min-height: 150px;
+  padding: 22px;
+  background: linear-gradient(
+    145deg,
+    #fffdf8,
+    #fffdf8
+  );
+  border: 1px solid #59452e;
+  border-radius: 14px;
+  transition: 0.25s ease;
+}
+
+#root .admin-dashboard .stat-card:hover {
+  transform: translateY(-4px);
+  border-color: #d4af70;
+  box-shadow: 0 10px 25px rgba(212, 175, 112, 0.08);
+}
+
+#root .admin-dashboard .stat-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 20px;
+  color: #1c1c1c;
+  font-size: 13px;
+}
+
+#root .admin-dashboard .stat-card-top svg {
+  width: 40px;
+  height: 40px;
+  padding: 10px;
+  box-sizing: border-box;
+  flex-shrink: 0;
+  background: #fffdf8;
+  color: #1c1c1c;
+  border: 1px solid #59452e;
+  border-radius: 10px;
+}
+
+#root .admin-dashboard .stat-card:nth-child(2) svg {
+  background: #fffdf8;
+  color: #1c1c1c;
+  border-color: #345b42;
+}
+
+#root .admin-dashboard .stat-card:nth-child(3) svg {
+  background: #fffdf8;
+  color: #1c1c1c;
+  border-color: #806039;
+}
+
+#root .admin-dashboard .stat-card:nth-child(4) svg {
+  background: #fffdf8;
+  color: #1c1c1c;
+  border-color: #34516f;
+}
+
+#root .admin-dashboard .stat-card h2 {
+  margin: 0 0 10px;
+  color: #1c1c1c;
+  font-size: clamp(24px, 2.5vw, 32px);
+  overflow-wrap: anywhere;
+}
+
+#root .admin-dashboard .stat-card p {
+  margin: 0;
+  color: #91877a;
+  font-size: 11px;
+}
+
+/* =====================================
+   ORDER SECTION
+===================================== */
+
+#root .admin-dashboard .orders-section {
+  min-width: 0;
+  padding: 24px;
+  background: #fffdf8;
+  border: 1px solid #493b2b;
+  border-radius: 16px;
+}
+
+#root .orders-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #493b2b;
+}
+
+#root .orders-section-header h2 {
+  margin: 0 0 8px;
+  color: #1c1c1c;
+  font-size: 23px;
+  font-weight: 600;
+}
+
+#root .orders-section-header p:not(.eyebrow) {
+  margin: 0;
+  color: #1c1c1c;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+#root .orders-count {
+  padding: 9px 14px;
+  background: #fffdf8;
+  color: #1c1c1c;
+  border: 1px solid #59452e;
+  border-radius: 8px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+/* =====================================
+   SEARCH AND FILTER TOOLBAR
+===================================== */
+
+#root .orders-toolbar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+#root .order-search {
+  display: flex;
+  align-items: center;
+  flex: 1 1 220px;
+  gap: 10px;
+  min-width: 0;
+  padding: 0 14px;
+  min-height: 44px;
+  background: #fffdf8;
+  border: 1px solid #59452e;
+  border-radius: 9px;
+  color: #1c1c1c;
+}
+
+#root .order-search:focus-within {
+  border-color: #d4af70;
+}
+
+#root .order-search input {
+  width: 100%;
+  min-width: 0;
+  padding: 12px 0;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #1c1c1c;
+  font-size: 13px;
+}
+
+#root .order-search input::placeholder {
+  color: #81776b;
+}
+
+#root .filter-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #1c1c1c;
+  font-size: 12px;
+}
+
+#root .orders-toolbar select {
+  min-height: 44px;
+  padding: 10px 12px;
+  background: #fffdf8;
+  color: #1c1c1c;
+  border: 1px solid #59452e;
+  border-radius: 8px;
+  font-size: 12px;
+  outline: none;
+  cursor: pointer;
+}
+
+#root .orders-toolbar select:focus {
+  border-color: #d4af70;
+}
+
+#root .orders-toolbar select option {
+  background: #fffdf8;
+  color: #1c1c1c;
+}
+
+/* RESET BUTTON */
+
+#root .reset-filters-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 10px 14px;
+  background: #fffdf8;
+  color: #1c1c1c;
+  border: 1px solid #59452e;
+  border-radius: 8px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+#root .reset-filters-btn:hover {
+  background: #fffdf8;
+  border-color: #d4af70;
+}
+
+#root .reset-filters-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+#root .order-table-container {
+  width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+}
+
+/* =====================================
+   ORDER SUCCESS MESSAGE
+===================================== */
+
+#root .order-success-message {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 15px 18px;
+  margin-bottom: 20px;
+  background: #fffdf8;
+  border: 1px solid #345b42;
+  border-radius: 10px;
+  color: #1c1c1c;
+  font-size: 13px;
+}
+
+#root .order-success-message button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+  background: transparent;
+  border: none;
+  color: #1c1c1c;
+  cursor: pointer;
+}
+
+/* =====================================
+   CREATE ORDER MODAL
+===================================== */
+
+#root .create-order-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: #fffdf8;
+  backdrop-filter: blur(5px);
+}
+
+#root .create-order-modal {
+  width: 680px;
+  max-width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 28px;
+  box-sizing: border-box;
+  background: #fffdf8;
+  color: #1c1c1c;
+  border: 1px solid #806039;
+  border-radius: 18px;
+  box-shadow: 0 20px 70px #fffdf8;
+  animation: createOrderOpen 0.25s ease;
+}
+
+@keyframes createOrderOpen {
+  from {
+    opacity: 0;
+    transform: translateY(15px) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* MODAL HEADER */
+
+#root .create-order-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding-bottom: 18px;
+  margin-bottom: 22px;
+  border-bottom: 1px solid #493b2b;
+}
+
+#root .create-order-header h2 {
+  margin: 0;
+  color: #1c1c1c;
+  font-family: Georgia, serif;
+  font-size: 26px;
+}
+
+#root .create-order-close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 35px;
+  height: 35px;
+  padding: 0;
+  background: #fffdf8;
+  border: 1px solid #754044;
+  color: #1c1c1c;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#root .create-order-close:hover {
+  background: #fffdf8;
+}
+
+/* CUSTOMER DETAILS */
+
+#root .create-order-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 25px;
+}
+
+#root .create-order-fields label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #1c1c1c;
+  font-size: 12px;
+}
+
+#root .create-order-fields label:first-child {
+  grid-column: 1 / -1;
+}
+
+#root .create-order-fields input,
+#root .create-order-fields select {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 12px;
+  box-sizing: border-box;
+  background: #fffdf8;
+  border: 1px solid #59452e;
+  border-radius: 8px;
+  color: #1c1c1c;
+  font-size: 13px;
+  outline: none;
+}
+
+#root .create-order-fields input:focus,
+#root .create-order-fields select:focus {
+  border-color: #d4af70;
+}
+
+#root .create-order-fields input::placeholder {
+  color: #81776b;
+}
+
+/* =====================================
+   SELECT MENU ITEMS
+===================================== */
+
+#root .create-order-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+#root .create-order-menu h3 {
+  margin: 0 0 8px;
+  color: #1c1c1c;
+  font-size: 17px;
+}
+
+#root .create-order-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 15px;
+  background: #fffdf8;
+  border: 1px solid #493b2b;
+  border-radius: 10px;
+  transition: 0.2s ease;
+}
+
+#root .create-order-item:hover {
+  border-color: #806039;
+  background: #fffdf8;
+}
+
+#root .create-order-item strong {
+  color: #1c1c1c;
+  font-size: 13px;
+}
+
+#root .create-order-item p,
+#root .create-order-item small {
+  margin: 5px 0 0;
+  color: #1c1c1c;
+  font-size: 12px;
+}
+
+/* QUANTITY CONTROLS */
+
+#root .create-order-quantity {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+#root .create-order-quantity button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  background: #fffdf8;
+  border: 1px solid #806039;
+  border-radius: 7px;
+  color: #1c1c1c;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+#root .create-order-quantity button:hover {
+  background: #d4af70;
+  color: #17120c;
+}
+
+#root .create-order-quantity button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+#root .create-order-quantity span {
+  min-width: 20px;
+  color: #1c1c1c;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* ORDER SUMMARY */
+
+#root .create-order-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 20px;
+  background: #fffdf8;
+  border: 1px solid #806039;
+  border-radius: 12px;
+  margin-bottom: 22px;
+}
+
+#root .create-order-summary span,
+#root .create-order-summary p {
+  color: #1c1c1c;
+  font-size: 12px;
+}
+
+#root .create-order-summary strong,
+#root .create-order-summary h3 {
+  color: #1c1c1c;
+  font-size: 20px;
+}
+
+/* MODAL FOOTER */
+
+#root .create-order-footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-top: 18px;
+  border-top: 1px solid #493b2b;
+}
+
+#root .create-order-footer button:not(.new-order-btn) {
+  padding: 12px 20px;
+  background: #fffdf8;
+  border: 1px solid #59452e;
+  border-radius: 8px;
+  color: #1c1c1c;
+  cursor: pointer;
+}
+
+#root .create-order-footer button:not(.new-order-btn):hover {
+  background: #fffdf8;
+  color: #1c1c1c;
+}
+
+/* DEMO NOTE */
+
+#root .admin-dashboard .demo-note {
+  margin-top: 20px;
+  color: #91877a;
+  font-size: 11px;
+  text-align: center;
+  line-height: 1.7;
+}
+
+/* SCROLLBAR */
+
+#root .create-order-modal::-webkit-scrollbar {
+  width: 6px;
+}
+
+#root .create-order-modal::-webkit-scrollbar-thumb {
+  background: #fffdf8;
+  border-radius: 10px;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 1200px) {
+  #root .admin-dashboard .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  #root .admin-dashboard .orders-section {
+    padding: 16px;
+  }
+
+  #root .admin-dashboard .stat-card {
+    padding: 16px;
+  }
+
+  #root .order-search {
+    flex-basis: 100%;
+  }
+
+  #root .orders-toolbar select {
+    flex: 1 1 130px;
+  }
+
+  #root .create-order-modal {
+    padding: 20px;
+  }
+
+  #root .create-order-fields {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  #root .admin-dashboard .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  #root .create-order-overlay {
+    padding: 10px;
+  }
+
+  #root .create-order-item {
+    padding: 12px;
+  }
+
+  #root .create-order-quantity {
+    gap: 6px;
+  }
+
+  #root .create-order-footer {
+    flex-wrap: wrap;
+  }
+
+  #root .create-order-footer button {
+    flex: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #root .create-order-modal {
+    animation: none;
+  }
+
+  #root .admin-dashboard .stat-card,
+  #root .admin-dashboard .new-order-btn {
+    transition: none;
+  }
+
+  #root .admin-dashboard .stat-card:hover,
+  #root .admin-dashboard .new-order-btn:hover {
+    transform: none;
+  }
+}

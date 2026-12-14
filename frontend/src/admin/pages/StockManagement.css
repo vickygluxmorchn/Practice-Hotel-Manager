@@ -1,0 +1,788 @@
+
+/* =====================================
+   LUXMOR RESTAURANT - STOCK MANAGEMENT
+===================================== */
+
+#root .stock-page,
+#root .stock-management {
+  width: 100%;
+  min-width: 0;
+  color: #1c1c1c;
+}
+
+/* HEADER */
+
+#root .stock-header,
+#root .stock-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 30px;
+  margin-bottom: 25px;
+  background: linear-gradient(
+    120deg,
+    #fffdf8,
+    #fffdf8,
+    #fffdf8
+  );
+  border: 1px solid #59452e;
+  border-radius: 16px;
+}
+
+#root .stock-header h1,
+#root .stock-heading h1 {
+  margin: 0 0 12px;
+  color: #1c1c1c;
+  font-family: Georgia, serif;
+  font-size: 32px;
+}
+
+#root .stock-header p,
+#root .stock-heading p {
+  color: #1c1c1c;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+#root .stock-page .eyebrow,
+#root .stock-management .eyebrow {
+  color: #1c1c1c;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+/* =====================================
+   ADD STOCK BUTTON
+===================================== */
+
+#root .add-stock-btn,
+#root .stock-add-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 20px;
+  background: linear-gradient(
+    135deg,
+    #e4c58d,
+    #b58a4c
+  );
+  border: 1px solid #d4af70;
+  border-radius: 9px;
+  color: #17120c;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+#root .add-stock-btn:hover,
+#root .stock-add-btn:hover {
+  filter: brightness(1.12);
+  transform: translateY(-2px);
+}
+
+/* =====================================
+   STOCK STATISTICS
+===================================== */
+
+#root .stock-stats,
+#root .stock-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+#root .stock-stat-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+  padding: 22px;
+  background: linear-gradient(
+    145deg,
+    #fffdf8,
+    #fffdf8
+  );
+  border: 1px solid #59452e;
+  border-radius: 14px;
+  transition: 0.25s ease;
+}
+
+#root .stock-stat-card:hover {
+  transform: translateY(-4px);
+  border-color: #d4af70;
+  box-shadow: 0 8px 25px rgba(212, 175, 112, 0.1);
+}
+
+#root .stock-stat-card svg {
+  color: #1c1c1c;
+}
+
+#root .stock-stat-card:nth-child(2) svg {
+  color: #1c1c1c;
+}
+
+#root .stock-stat-card:nth-child(3) svg {
+  color: #1c1c1c;
+}
+
+#root .stock-stat-card:nth-child(4) svg {
+  color: #1c1c1c;
+}
+
+#root .stock-stat-card h2,
+#root .stock-stat-card strong {
+  margin: 0;
+  color: #1c1c1c;
+  font-size: 30px;
+}
+
+#root .stock-stat-card p,
+#root .stock-stat-card span {
+  margin: 0;
+  color: #1c1c1c;
+  font-size: 13px;
+}
+
+/* =====================================
+   STOCK ALERTS
+===================================== */
+
+#root .stock-alert,
+#root .low-stock-alert {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 20px;
+  margin-bottom: 22px;
+  background: #fffdf8;
+  border: 1px solid #806039;
+  border-radius: 10px;
+  color: #1c1c1c;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+#root .stock-alert svg,
+#root .low-stock-alert svg {
+  flex-shrink: 0;
+}
+
+#root .stock-success-message {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px;
+  margin-bottom: 20px;
+  background: #fffdf8;
+  border: 1px solid #345b42;
+  border-radius: 9px;
+  color: #1c1c1c;
+}
+
+#root .stock-error,
+#root .stock-error-message {
+  padding: 12px;
+  margin-bottom: 15px;
+  background: #fffdf8;
+  border: 1px solid #854444;
+  border-radius: 8px;
+  color: #1c1c1c;
+  font-size: 13px;
+}
+
+/* =====================================
+   STOCK SECTION
+===================================== */
+
+#root .stock-section,
+#root .stock-panel {
+  min-width: 0;
+  padding: 24px;
+  background: #fffdf8;
+  border: 1px solid #493b2b;
+  border-radius: 16px;
+}
+
+#root .stock-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding-bottom: 18px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #493b2b;
+}
+
+#root .stock-section-header h2 {
+  margin: 0;
+  color: #1c1c1c;
+  font-size: 22px;
+}
+
+/* =====================================
+   SEARCH AND FILTERS
+===================================== */
+
+#root .stock-toolbar,
+#root .stock-filters {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+#root .stock-search {
+  display: flex;
+  align-items: center;
+  flex: 1 1 240px;
+  gap: 10px;
+  min-width: 0;
+  min-height: 44px;
+  padding: 0 14px;
+  background: #fffdf8;
+  border: 1px solid #59452e;
+  border-radius: 9px;
+  color: #1c1c1c;
+}
+
+#root .stock-search:focus-within {
+  border-color: #d4af70;
+}
+
+#root .stock-search input {
+  width: 100%;
+  min-width: 0;
+  padding: 12px 0;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #1c1c1c;
+  font-size: 13px;
+}
+
+#root .stock-search input::placeholder {
+  color: #81776b;
+}
+
+#root .stock-toolbar select,
+#root .stock-filters select {
+  min-height: 44px;
+  padding: 10px 14px;
+  background: #fffdf8;
+  border: 1px solid #59452e;
+  border-radius: 8px;
+  color: #1c1c1c;
+  font-size: 13px;
+  outline: none;
+  cursor: pointer;
+}
+
+#root .stock-toolbar select:focus,
+#root .stock-filters select:focus {
+  border-color: #d4af70;
+}
+
+/* FILTER BUTTONS */
+
+#root .stock-filter-btn {
+  padding: 10px 16px;
+  background: #fffdf8;
+  border: 1px solid #59452e;
+  border-radius: 8px;
+  color: #1c1c1c;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+#root .stock-filter-btn.active,
+#root .stock-filter-btn:hover {
+  background: #fffdf8;
+  border-color: #d4af70;
+  color: #1c1c1c;
+}
+
+/* =====================================
+   STOCK TABLE
+===================================== */
+
+#root .stock-table-wrapper,
+#root .stock-table-container {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #493b2b;
+  border-radius: 12px;
+}
+
+#root .stock-table {
+  width: 100%;
+  min-width: 850px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+#root .stock-table thead {
+  background: #fffdf8;
+}
+
+#root .stock-table th {
+  padding: 17px 15px;
+  color: #1c1c1c;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+  white-space: nowrap;
+  border-bottom: 1px solid #59452e;
+}
+
+#root .stock-table td {
+  padding: 18px 15px;
+  color: #1c1c1c;
+  font-size: 13px;
+  vertical-align: middle;
+  border-bottom: 1px solid #352b20;
+}
+
+#root .stock-table tbody tr {
+  background: #fffdf8;
+  transition: background 0.2s ease;
+}
+
+#root .stock-table tbody tr:nth-child(even) {
+  background: #fffdf8;
+}
+
+#root .stock-table tbody tr:hover {
+  background: #fffdf8;
+}
+
+#root .stock-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+#root .stock-id {
+  color: #1c1c1c;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+#root .stock-item-name,
+#root .stock-name {
+  color: #1c1c1c;
+  font-weight: 600;
+}
+
+#root .stock-category,
+#root .stock-unit {
+  color: #1c1c1c;
+  font-size: 12px;
+}
+
+/* =====================================
+   STOCK STATUS BADGES
+===================================== */
+
+#root .stock-status,
+#root .stock-page .status-badge,
+#root .stock-management .status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 12px;
+  background: #fffdf8;
+  border: 1px solid #59452e;
+  border-radius: 20px;
+  color: #1c1c1c;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* IN STOCK */
+
+#root .stock-table .in-stock,
+#root .stock-table .status-in-stock,
+#root .stock-table .stock-in {
+  background: #fffdf8;
+  border-color: #345b42;
+  color: #1c1c1c;
+}
+
+/* LOW STOCK */
+
+#root .stock-table .low-stock,
+#root .stock-table .status-low-stock,
+#root .stock-table .stock-low {
+  background: #fffdf8;
+  border-color: #806039;
+  color: #1c1c1c;
+}
+
+/* OUT OF STOCK */
+
+#root .stock-table .out-of-stock,
+#root .stock-table .status-out-of-stock,
+#root .stock-table .stock-out {
+  background: #fffdf8;
+  border-color: #854444;
+  color: #1c1c1c;
+}
+
+/* =====================================
+   QUANTITY CONTROLS
+===================================== */
+
+#root .stock-quantity,
+#root .stock-quantity-control,
+#root .stock-quantity-controls,
+#root .stock-qty-control {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  white-space: nowrap;
+}
+
+#root .stock-quantity strong,
+#root .stock-quantity-control strong,
+#root .stock-quantity-controls strong,
+#root .stock-qty-control strong {
+  min-width: 30px;
+  color: #1c1c1c;
+  text-align: center;
+  font-size: 15px;
+}
+
+#root .stock-quantity button,
+#root .stock-quantity-control button,
+#root .stock-quantity-controls button,
+#root .stock-qty-control button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  background: #fffdf8;
+  border: 1px solid #806039;
+  border-radius: 7px;
+  color: #1c1c1c;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+#root .stock-quantity button:hover,
+#root .stock-quantity-control button:hover,
+#root .stock-quantity-controls button:hover,
+#root .stock-qty-control button:hover {
+  background: #d4af70;
+  color: #17120c;
+}
+
+#root .stock-page button:disabled,
+#root .stock-management button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* =====================================
+   EDIT AND DELETE BUTTONS
+===================================== */
+
+#root .stock-actions,
+#root .stock-table-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+#root .stock-actions button,
+#root .stock-table-actions button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-width: 34px;
+  min-height: 34px;
+  padding: 8px;
+  background: #fffdf8;
+  border: 1px solid #806039;
+  border-radius: 8px;
+  color: #1c1c1c;
+  font-size: 12px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+/* EDIT */
+
+#root .stock-page .edit-btn,
+#root .stock-management .edit-btn,
+#root .stock-edit-btn {
+  background: #fffdf8;
+  border: 1px solid #806039;
+  color: #1c1c1c;
+}
+
+/* LIGHT RED DELETE */
+
+#root .stock-page .delete-btn,
+#root .stock-management .delete-btn,
+#root .stock-delete-btn {
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(248, 113, 113, 0.4);
+  color: #1c1c1c;
+}
+
+#root .stock-page .delete-btn:hover,
+#root .stock-management .delete-btn:hover,
+#root .stock-delete-btn:hover {
+  background: rgba(255,255,255,0.25);
+  border-color: #f87171;
+  color: #1c1c1c;
+}
+
+#root .stock-actions button:hover,
+#root .stock-table-actions button:hover {
+  filter: brightness(1.2);
+}
+
+/* =====================================
+   ADD / EDIT STOCK MODAL
+===================================== */
+
+#root .stock-modal-overlay,
+#root .stock-overlay,
+#root .modal-overlay:has(.stock-modal) {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: #fffdf8;
+  backdrop-filter: blur(5px);
+}
+
+#root .stock-modal {
+  width: 550px;
+  max-width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 28px;
+  box-sizing: border-box;
+  background: #fffdf8;
+  border: 1px solid #806039;
+  border-radius: 16px;
+  color: #1c1c1c;
+  box-shadow: 0 20px 60px #fffdf8;
+}
+
+#root .stock-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding-bottom: 18px;
+  margin-bottom: 22px;
+  border-bottom: 1px solid #493b2b;
+}
+
+#root .stock-modal-header h2 {
+  margin: 0;
+  color: #1c1c1c;
+  font-family: Georgia, serif;
+  font-size: 25px;
+}
+
+#root .stock-modal-close,
+#root .stock-modal .close-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 35px;
+  height: 35px;
+  padding: 0;
+  background: #fffdf8;
+  border: 1px solid #754044;
+  border-radius: 8px;
+  color: #1c1c1c;
+  cursor: pointer;
+}
+
+/* STOCK FORM */
+
+#root .stock-form,
+#root .stock-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+#root .stock-modal label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #1c1c1c;
+  font-size: 12px;
+}
+
+#root .stock-modal input,
+#root .stock-modal select {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 12px;
+  box-sizing: border-box;
+  background: #fffdf8;
+  border: 1px solid #59452e;
+  border-radius: 8px;
+  color: #1c1c1c;
+  font-size: 13px;
+  outline: none;
+}
+
+#root .stock-modal input:focus,
+#root .stock-modal select:focus {
+  border-color: #d4af70;
+}
+
+#root .stock-modal input::placeholder {
+  color: #81776b;
+}
+
+#root .stock-modal .full-width {
+  grid-column: 1 / -1;
+}
+
+/* MODAL FOOTER */
+
+#root .stock-modal-footer,
+#root .stock-form-actions {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid #493b2b;
+}
+
+#root .stock-save-btn {
+  padding: 12px 20px;
+  background: #d4af70;
+  border: 1px solid #d4af70;
+  border-radius: 8px;
+  color: #17120c;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+#root .stock-cancel-btn {
+  padding: 12px 20px;
+  background: #fffdf8;
+  border: 1px solid #59452e;
+  border-radius: 8px;
+  color: #1c1c1c;
+  cursor: pointer;
+}
+
+/* EMPTY STOCK STATE */
+
+#root .stock-empty,
+#root .stock-empty-state,
+#root .stock-table td[colspan] {
+  padding: 45px 20px;
+  color: #1c1c1c;
+  text-align: center;
+  font-size: 13px;
+}
+
+/* SCROLLBAR */
+
+#root .stock-table-wrapper::-webkit-scrollbar {
+  height: 6px;
+}
+
+#root .stock-modal::-webkit-scrollbar {
+  width: 6px;
+}
+
+#root .stock-table-wrapper::-webkit-scrollbar-thumb,
+#root .stock-modal::-webkit-scrollbar-thumb {
+  background: #fffdf8;
+  border-radius: 10px;
+}
+
+/* KEYBOARD ACCESSIBILITY */
+
+#root .stock-page button:focus-visible,
+#root .stock-management button:focus-visible {
+  outline: 2px solid #d4af70;
+  outline-offset: 3px;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 1200px) {
+  #root .stock-stats,
+  #root .stock-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  #root .stock-header,
+  #root .stock-heading {
+    padding: 20px;
+  }
+
+  #root .stock-section,
+  #root .stock-panel {
+    padding: 16px;
+  }
+
+  #root .stock-search {
+    flex-basis: 100%;
+  }
+
+  #root .stock-form,
+  #root .stock-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  #root .stock-modal {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  #root .stock-stats,
+  #root .stock-stats-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #root .stock-stat-card,
+  #root .stock-table tbody tr,
+  #root .stock-page button,
+  #root .stock-management button {
+    transition: none;
+  }
+
+  #root .stock-stat-card:hover {
+    transform: none;
+  }
+}

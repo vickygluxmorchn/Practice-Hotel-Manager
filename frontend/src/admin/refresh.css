@@ -1,0 +1,57 @@
+
+/* ── LUXMOR OPERATIONS / FUTURE-HOSPITALITY UI ───────────────────── */
+:root{--ops-bg:#090c0b;--ops-panel:#121715;--ops-panel-2:#191f1b;--ops-line:rgba(222,190,128,.18);--ops-gold:#d8b875;--ops-cream:#f4eddf;--ops-muted:#a79f91;--ops-green:#b9df72}
+html{background:var(--ops-bg)}
+body{background:radial-gradient(ellipse at 92% 0%,rgba(179,132,65,.12),transparent 34%),radial-gradient(ellipse at 0% 80%,rgba(255,255,255,0.08),transparent 38%),var(--ops-bg);color:var(--ops-cream);font-family:Inter,"Segoe UI",sans-serif}
+#root .app-shell{min-height:100vh;background:transparent}
+#root .sidebar.lux-sidebar{width:274px;min-width:274px;padding:25px 17px 18px;background:linear-gradient(180deg,#fffdf8,#fffdf8 42%,#fffdf8);border-right:1px solid var(--ops-line);box-shadow:16px 0 55px rgba(255,255,255,0.22);height:100vh;overflow-y:auto}
+#root .lux-brand{padding:12px 5px 26px;display:flex;flex-direction:column;align-items:center;text-align:center}
+#root .lux-brand-icon{width:54px;height:54px;background:rgba(216,184,117,.09);border:1px solid #dcdcd6;border-radius:17px;color:var(--ops-gold);box-shadow:0 0 35px rgba(216,184,117,.08)}
+#root .lux-brand h2{font:600 23px/1.12 Georgia,serif;letter-spacing:.09em;color:var(--ops-cream);margin:12px 0 7px}
+#root .lux-brand p{color:var(--ops-gold);font-size:9px;letter-spacing:.3em}
+#root .lux-brand-line{background:linear-gradient(90deg,transparent,rgba(216,184,117,.45),transparent);margin-top:17px}
+#root .lux-menu-label{color:#817d71;font-size:9px;letter-spacing:.24em;font-weight:700;padding-left:12px}
+#root .lux-menu{gap:7px}
+#root .lux-nav-item{min-height:54px;border:1px solid transparent;border-radius:13px;color:#1c1c1c;background:transparent;padding:0 13px;transition:background .2s,border-color .2s,color .2s,transform .2s}
+#root .lux-nav-item:hover{background:rgba(216,184,117,.07);color:var(--ops-cream);transform:translateX(2px)}
+#root .lux-nav-item.active{background:linear-gradient(110deg,rgba(216,184,117,.18),rgba(216,184,117,.045));border-color:#dcdcd6;color:#1c1c1c;box-shadow:inset 3px 0 0 var(--ops-gold),0 8px 24px rgba(255,255,255,0.15)}
+#root .lux-nav-item.active svg{color:var(--ops-gold)}
+#root .lux-cafe-card{background:linear-gradient(145deg,#fffdf8,#fffdf8);border:1px solid var(--ops-line);border-radius:16px}
+#root .lux-cafe-card-content h3{color:var(--ops-cream)}
+#root .lux-online-status{color:#1c1c1c}
+#root .main-content{flex:1;min-width:0;padding:24px clamp(18px,2.3vw,38px) 60px;background:transparent}
+#root .main-content>div:first-child{max-width:100%;padding:4px 0 16px!important}
+#root .main-content>div:first-child span{color:#958f82}
+#root .main-content>div:first-child button{border:1px solid var(--ops-line);background:#fffdf8;color:var(--ops-gold);border-radius:11px;padding:10px 16px;transition:.2s}
+#root .main-content>div:first-child button:hover{background:rgba(216,184,117,.12);border-color:#dcdcd6}
+#root .kingdom-header{margin-bottom:24px}
+#root .kingdom-topbar{min-height:56px;margin-bottom:14px}
+#root .kingdom-workspace{color:var(--ops-gold)}
+#root .kingdom-workspace span{color:#888477;letter-spacing:.2em}
+#root .kingdom-workspace strong{color:var(--ops-cream);font-size:14px}
+#root .kingdom-header-branch,#root .kingdom-header-actions>button,#root .kingdom-header-actions .kingdom-notification-button,#root .kingdom-user-card{background:linear-gradient(145deg,#fffdf8,#fffdf8)!important;border:1px solid var(--ops-line)!important;border-radius:12px!important;color:var(--ops-gold)!important}
+#root .kingdom-header-branch select{color:var(--ops-gold)}
+#root .admin-dashboard,#root .overview-page{color:var(--ops-cream)}
+#root .admin-dashboard .dashboard-heading h1,#root .dashboard-heading h2,#root .overview-header h1{font-family:Georgia,serif;letter-spacing:-.035em}
+#root .admin-dashboard .eyebrow,#root .overview-page .eyebrow{color:var(--ops-gold);letter-spacing:.2em}
+#root .overview-header{position:relative;overflow:hidden;background:linear-gradient(112deg,#fffdf8,#fffdf8 68%);border:1px solid #dcdcd6;border-radius:20px;padding:clamp(25px,3vw,42px);box-shadow:0 24px 70px rgba(255,255,255,0.2)}
+#root .overview-header::after{content:"L";position:absolute;right:4%;top:50%;transform:translateY(-50%);font:300 180px Georgia,serif;color:rgba(216,184,117,.055);pointer-events:none}
+#root .overview-header h1{font-size:clamp(32px,3.5vw,48px)}
+#root .overview-header p:not(.eyebrow){color:#1c1c1c}
+#root .admin-dashboard .new-order-btn{border-radius:12px;background:linear-gradient(135deg,#e7cb91,#c39b5e);border:1px solid #e5c98f;box-shadow:0 10px 28px rgba(216,184,117,.12)}
+#root .admin-dashboard .new-order-btn:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(216,184,117,.2)}
+#root .admin-dashboard .stat-card,#root .overview-page .stat-card,#root .overview-page .overview-card,#root .admin-dashboard .orders-panel,#root .admin-dashboard .table-container,#root .admin-dashboard .order-table-container,#root .admin-dashboard .filter-panel,#root .admin-dashboard .chart-card{background:linear-gradient(145deg,#fffdf8,#fffdf8)!important;border:1px solid var(--ops-line)!important;border-radius:17px!important;box-shadow:0 16px 45px rgba(255,255,255,0.16)!important}
+#root .admin-dashboard .stat-card:hover,#root .overview-page .stat-card:hover{border-color:#dcdcd6!important;transform:translateY(-3px);transition:.22s}
+#root .admin-dashboard input,#root .admin-dashboard select,#root .admin-dashboard textarea,#root .overview-page input,#root .overview-page select{background:#fffdf8!important;color:var(--ops-cream)!important;border:1px solid var(--ops-line)!important;border-radius:10px!important}
+#root .admin-dashboard button,#root .overview-page button,#root .main-content button{transition:filter .18s,transform .18s,border-color .18s}
+#root .admin-dashboard button:hover:not(:disabled),#root .overview-page button:hover:not(:disabled){filter:brightness(1.08)}
+#root .admin-dashboard table,#root .overview-page table{border-collapse:separate;border-spacing:0}
+#root .admin-dashboard th,#root .overview-page th{color:var(--ops-gold);background:#fffdf8}
+#root .admin-dashboard td,#root .overview-page td{border-color:#dcdcd6;color:#1c1c1c}
+#root .admin-dashboard tr:hover td{background:rgba(216,184,117,.035)}
+#root .admin-dashboard .modal,#root .admin-dashboard [role=dialog]{background:#fffdf8;border:1px solid var(--ops-line);border-radius:20px;box-shadow:0 30px 100px #fffdf8}
+#root .main-content .card,#root .main-content [class*=card]{border-color:var(--ops-line)}
+:focus-visible{outline:2px solid var(--ops-gold)!important;outline-offset:3px}
+@media(max-width:900px){#root .sidebar.lux-sidebar{width:225px;min-width:225px}#root .main-content{padding:18px 16px 45px}}
+@media(max-width:680px){#root .app-shell{display:block}#root .sidebar.lux-sidebar{position:relative;width:100%;min-width:0;height:auto;padding:12px 14px;overflow:visible;border-right:0;border-bottom:1px solid var(--ops-line)}#root .lux-brand{padding:5px 0 12px;flex-direction:row;justify-content:flex-start;gap:12px;text-align:left}#root .lux-brand-icon{width:40px;height:40px;margin:0}#root .lux-brand h2{font-size:16px;margin:0}#root .lux-brand p{margin:4px 0 0}#root .lux-brand-line,#root .lux-sidebar-bottom{display:none}#root .lux-navigation{overflow-x:auto}#root .lux-menu-label{display:none}#root .lux-menu{display:flex;min-width:max-content;gap:6px}#root .lux-nav-item{min-height:42px;padding:0 12px;font-size:12px}#root .lux-nav-item.active{box-shadow:inset 0 -2px 0 var(--ops-gold)}#root .main-content{padding:14px 12px 36px}#root .kingdom-header-actions{gap:7px}#root .kingdom-topbar{align-items:flex-start}#root .overview-header{padding:22px}#root .overview-header::after{font-size:100px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
