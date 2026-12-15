@@ -1,0 +1,515 @@
+
+/* =====================================
+   LUXMOR RESTAURANT - KITCHEN OPERATIONS
+===================================== */
+
+#root .kitchen-dashboard,
+#root .kitchen-page {
+  width: 100%;
+  min-width: 0;
+  color: #1c1c1c;
+}
+
+/* KITCHEN HEADER */
+
+#root .kitchen-header,
+#root .kitchen-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 30px;
+  margin-bottom: 25px;
+  background: linear-gradient(
+    120deg,
+    #fffdf8,
+    #fffdf8,
+    #fffdf8
+  );
+  border: 1px solid #59452e;
+  border-radius: 16px;
+}
+
+#root .kitchen-header h1,
+#root .kitchen-heading h1 {
+  margin: 0 0 12px;
+  color: #1c1c1c;
+  font-family: Georgia, serif;
+  font-size: 32px;
+}
+
+#root .kitchen-header p,
+#root .kitchen-heading p {
+  color: #1c1c1c;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+#root .kitchen-dashboard .eyebrow,
+#root .kitchen-page .eyebrow {
+  color: #1c1c1c;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+/* =====================================
+   KITCHEN STATISTICS
+===================================== */
+
+#root .kitchen-stats,
+#root .kitchen-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+#root .kitchen-stat-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+  padding: 22px;
+  background: linear-gradient(
+    145deg,
+    #fffdf8,
+    #fffdf8
+  );
+  border: 1px solid #59452e;
+  border-radius: 14px;
+  transition: 0.25s ease;
+}
+
+#root .kitchen-stat-card:hover {
+  transform: translateY(-4px);
+  border-color: #d4af70;
+  box-shadow: 0 8px 25px rgba(212, 175, 112, 0.1);
+}
+
+#root .kitchen-stat-card svg {
+  color: #1c1c1c;
+}
+
+#root .kitchen-stat-card h2,
+#root .kitchen-stat-card strong {
+  margin: 0;
+  color: #1c1c1c;
+  font-size: 30px;
+}
+
+#root .kitchen-stat-card p,
+#root .kitchen-stat-card span {
+  margin: 0;
+  color: #1c1c1c;
+  font-size: 13px;
+}
+
+/* =====================================
+   KITCHEN ORDER SECTIONS
+===================================== */
+
+#root .kitchen-grid,
+#root .kitchen-board,
+#root .kitchen-columns {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: 20px;
+}
+
+#root .kitchen-section,
+#root .kitchen-column {
+  min-width: 0;
+  padding: 18px;
+  background: #fffdf8;
+  border: 1px solid #493b2b;
+  border-radius: 14px;
+}
+
+#root .kitchen-section-header,
+#root .kitchen-column-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-bottom: 16px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid #493b2b;
+}
+
+#root .kitchen-section-header h2,
+#root .kitchen-column-header h2 {
+  margin: 0;
+  color: #1c1c1c;
+  font-size: 18px;
+}
+
+#root .kitchen-section-header svg,
+#root .kitchen-column-header svg {
+  color: #1c1c1c;
+}
+
+#root .kitchen-count {
+  padding: 6px 12px;
+  background: #fffdf8;
+  border: 1px solid #59452e;
+  border-radius: 20px;
+  color: #1c1c1c;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* =====================================
+   ORDER CARDS
+===================================== */
+
+#root .kitchen-orders,
+#root .kitchen-order-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+#root .kitchen-order-card,
+#root .kitchen-card {
+  position: relative;
+  min-width: 0;
+  padding: 18px;
+  margin-bottom: 14px;
+  background: linear-gradient(
+    145deg,
+    #fffdf8,
+    #fffdf8
+  );
+  border: 1px solid #59452e;
+  border-radius: 12px;
+  transition: 0.25s ease;
+}
+
+#root .kitchen-order-card:hover,
+#root .kitchen-card:hover {
+  border-color: #d4af70;
+  box-shadow: 0 8px 20px rgba(255,255,255,0.2);
+}
+
+#root .kitchen-order-top,
+#root .kitchen-card-header,
+#root .kitchen-order-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+#root .kitchen-order-id {
+  color: #1c1c1c;
+  font-size: 14px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+#root .kitchen-order-card h3,
+#root .kitchen-card h3 {
+  margin: 0 0 10px;
+  color: #1c1c1c;
+  font-size: 16px;
+}
+
+/* CUSTOMER INFORMATION */
+
+#root .kitchen-customer {
+  margin-bottom: 10px;
+  color: #1c1c1c;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+#root .kitchen-order-meta,
+#root .kitchen-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 15px;
+  color: #1c1c1c;
+  font-size: 11px;
+}
+
+#root .kitchen-order-meta span,
+#root .kitchen-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+#root .kitchen-order-meta svg,
+#root .kitchen-meta svg {
+  color: #1c1c1c;
+}
+
+/* =====================================
+   FOOD ITEMS
+===================================== */
+
+#root .kitchen-items,
+#root .kitchen-order-items {
+  padding: 14px;
+  margin: 12px 0;
+  background: #fffdf8;
+  border: 1px solid #493b2b;
+  border-radius: 8px;
+  color: #1c1c1c;
+  font-size: 13px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+#root .kitchen-items h4,
+#root .kitchen-order-items h4 {
+  margin: 0 0 10px;
+  color: #1c1c1c;
+  font-size: 12px;
+}
+
+#root .kitchen-items p,
+#root .kitchen-order-items p {
+  margin: 0;
+}
+
+#root .kitchen-order-time,
+#root .kitchen-time {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #1c1c1c;
+  font-size: 12px;
+}
+
+/* =====================================
+   STATUS BADGES
+===================================== */
+
+#root .kitchen-dashboard .status-badge,
+#root .kitchen-page .status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border: 1px solid #59452e;
+  border-radius: 20px;
+  background: #fffdf8;
+  color: #1c1c1c;
+  font-size: 10px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+#root .kitchen-dashboard .status-new,
+#root .kitchen-page .status-new {
+  background: #fffdf8;
+  color: #1c1c1c;
+  border-color: #34516f;
+}
+
+#root .kitchen-dashboard .status-preparing,
+#root .kitchen-page .status-preparing {
+  background: #fffdf8;
+  color: #1c1c1c;
+  border-color: #806039;
+}
+
+#root .kitchen-dashboard .status-ready,
+#root .kitchen-page .status-ready {
+  background: #fffdf8;
+  color: #1c1c1c;
+  border-color: #28675c;
+}
+
+/* =====================================
+   KITCHEN ACTION BUTTONS
+===================================== */
+
+#root .kitchen-actions,
+#root .kitchen-order-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+#root .kitchen-actions button,
+#root .kitchen-order-actions button,
+#root .kitchen-action-btn,
+#root .kitchen-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex: 1 1 auto;
+  min-height: 42px;
+  padding: 12px 15px;
+  background: #fffdf8;
+  border: 1px solid #806039;
+  border-radius: 8px;
+  color: #1c1c1c;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+/* START PREPARING BUTTON */
+
+#root .kitchen-dashboard .prepare-btn,
+#root .kitchen-page .prepare-btn,
+#root .kitchen-prepare-btn,
+#root .kitchen-start-btn {
+  background: #fffdf8;
+  border: 1px solid #806039;
+  color: #1c1c1c;
+}
+
+/* MARK FOOD READY BUTTON */
+
+#root .kitchen-dashboard .ready-btn,
+#root .kitchen-page .ready-btn,
+#root .kitchen-ready-btn,
+#root .mark-ready-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 12px 15px;
+  background: #fffdf8;
+  border: 1px solid #345b42;
+  border-radius: 8px;
+  color: #1c1c1c;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+#root .kitchen-dashboard button:hover:not(:disabled),
+#root .kitchen-page button:hover:not(:disabled) {
+  filter: brightness(1.2);
+}
+
+#root .kitchen-dashboard button:disabled,
+#root .kitchen-page button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+#root .kitchen-dashboard button:focus-visible,
+#root .kitchen-page button:focus-visible {
+  outline: 2px solid #d4af70;
+  outline-offset: 3px;
+}
+
+/* =====================================
+   FOOD READY MESSAGE
+===================================== */
+
+#root .kitchen-ready-message,
+#root .kitchen-ready-note {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+  margin-top: 12px;
+  background: #fffdf8;
+  border: 1px solid #345b42;
+  border-radius: 8px;
+  color: #1c1c1c;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* =====================================
+   EMPTY ORDER STATE
+===================================== */
+
+#root .kitchen-empty,
+#root .kitchen-empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 180px;
+  padding: 25px;
+  background: #fffdf8;
+  border: 1px dashed #59452e;
+  border-radius: 10px;
+  color: #1c1c1c;
+  text-align: center;
+  font-size: 13px;
+}
+
+#root .kitchen-empty svg,
+#root .kitchen-empty-state svg {
+  color: #806039;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 1200px) {
+  #root .kitchen-grid,
+  #root .kitchen-board,
+  #root .kitchen-columns {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  #root .kitchen-header,
+  #root .kitchen-heading {
+    padding: 20px;
+  }
+
+  #root .kitchen-grid,
+  #root .kitchen-board,
+  #root .kitchen-columns {
+    grid-template-columns: 1fr;
+  }
+
+  #root .kitchen-stats,
+  #root .kitchen-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  #root .kitchen-stats,
+  #root .kitchen-stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  #root .kitchen-order-card,
+  #root .kitchen-card {
+    padding: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #root .kitchen-stat-card,
+  #root .kitchen-order-card,
+  #root .kitchen-card,
+  #root .kitchen-dashboard button,
+  #root .kitchen-page button {
+    transition: none;
+  }
+
+  #root .kitchen-stat-card:hover {
+    transform: none;
+  }
+}
