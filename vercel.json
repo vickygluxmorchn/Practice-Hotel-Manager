@@ -1,6 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "installCommand": "npm --prefix frontend ci && python3 -m pip install -r requirements.txt",
+  "installCommand": "cd frontend && npm ci && cd .. && python3 -m pip install -r requirements.txt",
   "buildCommand": "python3 backend/manage.py collectstatic --noinput && npm --prefix frontend run build",
   "outputDirectory": "frontend/dist",
   "rewrites": [
