@@ -1,0 +1,20 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "installCommand": "npm --prefix frontend install && python -m pip install -r requirements.txt",
+  "buildCommand": "python backend/manage.py migrate && python backend/manage.py collectstatic --noinput && npm --prefix frontend run build",
+  "outputDirectory": "frontend/dist",
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "/api/index.py"
+    },
+    {
+      "source": "/admin/:path*",
+      "destination": "/api/index.py"
+    },
+    {
+      "source": "/static/:path*",
+      "destination": "/api/index.py"
+    }
+  ]
+}

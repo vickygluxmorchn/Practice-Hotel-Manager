@@ -1,6 +1,7 @@
 // The menu is owned by the storefront backend (/api/menu/): it carries customizations,
 // veg / non-veg flags and verified prices. The admin screens read it from there.
-const luxBase = import.meta.env.VITE_LUX_API_URL || 'http://127.0.0.1:8000/api/';
+const luxBase = import.meta.env.VITE_LUX_API_URL
+  || (import.meta.env.DEV ? 'http://127.0.0.1:8000/api/' : '/api/');
 
 export async function listLuxMenu() {
   const res = await fetch(new URL('menu/', luxBase));
