@@ -1,5 +1,6 @@
 // Staff API. Must end in /api/ops/ (sign-in is at /api/ops/token/).
-const base = import.meta.env.VITE_API_URL || 'http://127.0.0.1:8000/api/ops/';
+const base = import.meta.env.VITE_API_URL
+  || (import.meta.env.DEV ? 'http://127.0.0.1:8000/api/ops/' : '/api/ops/');
 
 function readableError(status, path, text) {
   let message = '';
