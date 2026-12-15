@@ -2,7 +2,7 @@ from django.contrib import admin
 from django.urls import include, path
 
 urlpatterns = [
-    path("admin/", admin.site.urls),
+    path("django-admin/", admin.site.urls),
     # Public menu, read by the create-order form
     path("api/menu/", include("menu.urls")),
     # Password change for the signed-in staff member
