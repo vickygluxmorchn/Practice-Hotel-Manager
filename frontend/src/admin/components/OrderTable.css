@@ -1,0 +1,329 @@
+
+/* =====================================
+   LUXMOR RESTAURANT - ORDER TABLE
+===================================== */
+
+#root .order-table-wrapper {
+  width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+  background: #fffdf8;
+  border: 1px solid #493b2b;
+  border-radius: 12px;
+}
+
+/* TABLE */
+
+#root .order-table {
+  width: 100%;
+  min-width: 950px;
+  border-collapse: collapse;
+  text-align: left;
+  color: #1c1c1c;
+}
+
+/* =====================================
+   TABLE HEADER
+===================================== */
+
+#root .order-table thead {
+  background: linear-gradient(
+    135deg,
+    #fffdf8,
+    #fffdf8
+  );
+}
+
+#root .order-table th {
+  padding: 18px 16px;
+  color: #1c1c1c;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  white-space: nowrap;
+  border-bottom: 1px solid #59452e;
+}
+
+/* =====================================
+   TABLE BODY
+===================================== */
+
+#root .order-table td {
+  padding: 19px 16px;
+  color: #1c1c1c;
+  font-size: 13px;
+  line-height: 1.6;
+  vertical-align: middle;
+  border-bottom: 1px solid #352b20;
+}
+
+#root .order-table tbody tr {
+  background: #fffdf8;
+  transition: background 0.25s ease;
+}
+
+#root .order-table tbody tr:nth-child(even) {
+  background: #fffdf8;
+}
+
+#root .order-table tbody tr:hover {
+  background: #fffdf8;
+}
+
+#root .order-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* ORDER ID */
+
+#root .order-table td:first-child {
+  color: #1c1c1c;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* CUSTOMER NAME */
+
+#root .order-table td:nth-child(2) {
+  color: #1c1c1c;
+  font-weight: 500;
+  min-width: 110px;
+}
+
+/* BRANCH */
+
+#root .order-table td:nth-child(3) {
+  color: #1c1c1c;
+  white-space: nowrap;
+}
+
+/* ORDER CHANNEL */
+
+#root .order-table td:nth-child(4) {
+  color: #1c1c1c;
+  font-size: 12px;
+}
+
+/* FOOD ITEMS */
+
+#root .order-table td:nth-child(5) {
+  min-width: 180px;
+  max-width: 280px;
+  color: #1c1c1c;
+  overflow-wrap: anywhere;
+}
+
+/* ORDER AMOUNT */
+
+#root .order-table td:nth-child(6) {
+  color: #1c1c1c;
+  font-weight: 700;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+/* =====================================
+   ORDER STATUS BADGES
+===================================== */
+
+#root .order-table .status-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 7px 12px;
+  border: 1px solid #59452e;
+  border-radius: 20px;
+  background: #fffdf8;
+  color: #1c1c1c;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+#root .order-table .status-badge::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  flex-shrink: 0;
+  background: currentColor;
+  border-radius: 50%;
+}
+
+/* NEW ORDER */
+
+#root .order-table .status-new,
+#root .order-table .status-badge.new {
+  background: #fffdf8;
+  color: #1c1c1c;
+  border-color: #34516f;
+}
+
+/* PREPARING */
+
+#root .order-table .status-preparing,
+#root .order-table .status-badge.preparing {
+  background: #fffdf8;
+  color: #1c1c1c;
+  border-color: #806039;
+}
+
+/* FOOD READY */
+
+#root .order-table .status-ready,
+#root .order-table .status-badge.ready {
+  background: #fffdf8;
+  color: #1c1c1c;
+  border-color: #28675c;
+}
+
+/* OUT FOR DELIVERY */
+
+#root .order-table .status-out-for-delivery,
+#root .order-table .status-out,
+#root .order-table .status-badge.out-for-delivery {
+  background: #fffdf8;
+  color: #1c1c1c;
+  border-color: #62468a;
+}
+
+/* DELIVERED */
+
+#root .order-table .status-delivered,
+#root .order-table .status-badge.delivered {
+  background: #fffdf8;
+  color: #1c1c1c;
+  border-color: #345b42;
+}
+
+/* CANCELLED */
+
+#root .order-table .status-cancelled,
+#root .order-table .status-badge.cancelled {
+  background: #fffdf8;
+  color: #1c1c1c;
+  border-color: #854444;
+}
+
+/* =====================================
+   VIEW ORDER BUTTON
+===================================== */
+
+#root .order-table td:last-child button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 34px;
+  padding: 8px 14px;
+  background: #fffdf8;
+  color: #1c1c1c;
+  border: 1px solid #806039;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+#root .order-table td:last-child button:hover {
+  background: #d4af70;
+  color: #17120c;
+  border-color: #d4af70;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(212, 175, 112, 0.15);
+}
+
+#root .order-table td:last-child button:active {
+  transform: scale(0.96);
+}
+
+#root .order-table button:focus-visible {
+  outline: 2px solid #d4af70;
+  outline-offset: 3px;
+}
+
+#root .order-table button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* =====================================
+   EMPTY TABLE
+===================================== */
+
+#root .order-table td[colspan] {
+  padding: 50px 20px;
+  color: #1c1c1c;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 400;
+  white-space: normal;
+}
+
+#root .order-table .empty-state,
+#root .order-table .empty-orders {
+  padding: 40px 20px;
+  color: #1c1c1c;
+  text-align: center;
+}
+
+/* =====================================
+   SCROLLBAR
+===================================== */
+
+#root .order-table-wrapper::-webkit-scrollbar {
+  height: 6px;
+}
+
+#root .order-table-wrapper::-webkit-scrollbar-track {
+  background: #fffdf8;
+}
+
+#root .order-table-wrapper::-webkit-scrollbar-thumb {
+  background: #fffdf8;
+  border-radius: 10px;
+}
+
+#root .order-table-wrapper::-webkit-scrollbar-thumb:hover {
+  background: #d4af70;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 768px) {
+  #root .order-table {
+    min-width: 850px;
+  }
+
+  #root .order-table th,
+  #root .order-table td {
+    padding: 14px 12px;
+  }
+
+  #root .order-table td {
+    font-size: 12px;
+  }
+
+  #root .order-table .status-badge {
+    padding: 6px 10px;
+    font-size: 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #root .order-table tbody tr,
+  #root .order-table button {
+    transition: none;
+  }
+
+  #root .order-table button:hover {
+    transform: none;
+  }
+}
