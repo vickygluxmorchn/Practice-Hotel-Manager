@@ -32,7 +32,7 @@ if not SECRET_KEY:
 if not DEBUG and len(SECRET_KEY) < 50:
     raise ImproperlyConfigured("SECRET_KEY must be at least 50 characters when DEBUG is off.")
 
-ALLOWED_HOSTS = env_list("ALLOWED_HOSTS", "localhost,127.0.0.1")
+ALLOWED_HOSTS = env_list("ALLOWED_HOSTS", "localhost,127.0.0.1,.vercel.app")
 
 INSTALLED_APPS = [
     "django.contrib.admin",
@@ -49,6 +49,7 @@ INSTALLED_APPS = [
 
 MIDDLEWARE = [
     "django.middleware.security.SecurityMiddleware",
+    "whitenoise.middleware.WhiteNoiseMiddleware",
     "corsheaders.middleware.CorsMiddleware",
     "django.contrib.sessions.middleware.SessionMiddleware",
     "django.middleware.common.CommonMiddleware",
@@ -72,7 +73,8 @@ TEMPLATES = [{
     ]},
 }]
 
-# SQLite needs nothing installed. MySQL is available for production: set DB_ENGINE=mysql.
+# SQLite needs nothing installed. PostgreSQL is the production database on Vercel.
+# MySQL remains available for other deployments.
 DB_ENGINE = os.getenv("DB_ENGINE", "sqlite").strip().lower()
 if DB_ENGINE == "mysql":
     DATABASES = {"default": {
@@ -89,8 +91,26 @@ elif DB_ENGINE == "sqlite":
         "ENGINE": "django.db.backends.sqlite3",
         "NAME": BASE_DIR / "db.sqlite3",
     }}
+elif DB_ENGINE == "postgres":
+    from importlib import import_module
+
+    dj_database_url = import_module("dj_database_url")
+
+    database_url = (
+        os.getenv("DATABASE_URL", "").strip()
+        or os.getenv("POSTGRES_URL", "").strip()
+    )
+    if not database_url:
+        raise ImproperlyConfigured(
+            "DATABASE_URL or POSTGRES_URL must be set when DB_ENGINE=postgres."
+        )
+    DATABASES = {"default": dj_database_url.parse(
+        database_url,
+        conn_max_age=60,
+        ssl_require=not DEBUG,
+    )}
 else:
-    raise ImproperlyConfigured("DB_ENGINE must be 'sqlite' or 'mysql'.")
+    raise ImproperlyConfigured("DB_ENGINE must be 'sqlite', 'postgres', or 'mysql'.")
 
 AUTH_PASSWORD_VALIDATORS = [
     {"NAME": "django.contrib.auth.password_validation.UserAttributeSimilarityValidator"},
@@ -105,7 +125,14 @@ TIME_ZONE = os.getenv("TIME_ZONE", "Asia/Kolkata")
 USE_I18N = True
 USE_TZ = True
 
-STATIC_URL = "static/"
+STATIC_URL = "/static/"
+STATIC_ROOT = BASE_DIR / "staticfiles"
+if not DEBUG:
+    STORAGES = {
+        "staticfiles": {
+            "BACKEND": "whitenoise.storage.CompressedManifestStaticFilesStorage",
+        },
+    }
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 
 # The manager frontend (Vite dev server) calls this API from another origin.
