@@ -141,9 +141,15 @@ CORS_ALLOWED_ORIGINS = env_list(
 )
 CORS_ALLOW_CREDENTIALS = False  # tokens travel in the Authorization header, not cookies
 
+# Required for Django admin logins and any form POST from your Vercel domain.
+CSRF_TRUSTED_ORIGINS = env_list("CSRF_TRUSTED_ORIGINS", "https://Practice_Hotel_Manager.vercel.app")
+
 X_FRAME_OPTIONS = "DENY"
 SECURE_CONTENT_TYPE_NOSNIFF = True
 SECURE_REFERRER_POLICY = "strict-origin-when-cross-origin"
+# Vercel terminates HTTPS before the request reaches Django.
+# Without this, Django thinks the request is plain HTTP, and admin login fails with "CSRF verification failed".
+SECURE_PROXY_SSL_HEADER = ("HTTP_X_FORWARDED_PROTO", "https")
 if not DEBUG:
     SESSION_COOKIE_SECURE = True
     CSRF_COOKIE_SECURE = True
