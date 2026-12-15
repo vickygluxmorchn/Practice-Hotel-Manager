@@ -1,0 +1,589 @@
+
+/* =====================================
+   LUXMOR RESTAURANT - SETTINGS
+===================================== */
+
+#root .settings-page,
+#root .settings-management {
+  width: 100%;
+  min-width: 0;
+  color: #1c1c1c;
+}
+
+/* SETTINGS HEADER */
+
+#root .settings-header,
+#root .settings-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 30px;
+  margin-bottom: 25px;
+  background: linear-gradient(
+    120deg,
+    #fffdf8,
+    #fffdf8,
+    #fffdf8
+  );
+  border: 1px solid #59452e;
+  border-radius: 16px;
+}
+
+#root .settings-header h1,
+#root .settings-heading h1 {
+  margin: 0 0 12px;
+  color: #1c1c1c;
+  font-family: Georgia, serif;
+  font-size: 32px;
+}
+
+#root .settings-header p,
+#root .settings-heading p {
+  color: #1c1c1c;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+#root .settings-page .eyebrow {
+  color: #1c1c1c;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+/* =====================================
+   SETTINGS GRID
+===================================== */
+
+#root .settings-grid,
+#root .settings-layout {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 22px;
+}
+
+/* SETTINGS CARDS */
+
+#root .settings-card,
+#root .settings-panel,
+#root .settings-section {
+  min-width: 0;
+  padding: 25px;
+  margin-bottom: 22px;
+  background: linear-gradient(
+    145deg,
+    #fffdf8,
+    #fffdf8
+  );
+  border: 1px solid #59452e;
+  border-radius: 14px;
+  transition: border-color 0.25s ease;
+}
+
+#root .settings-card:hover,
+#root .settings-panel:hover {
+  border-color: #806039;
+}
+
+/* CARD HEADER */
+
+#root .settings-card-header,
+#root .settings-panel-header,
+#root .settings-section-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-bottom: 18px;
+  margin-bottom: 22px;
+  border-bottom: 1px solid #493b2b;
+}
+
+#root .settings-card-header h2,
+#root .settings-panel-header h2,
+#root .settings-section-header h2 {
+  margin: 0 0 6px;
+  color: #1c1c1c;
+  font-size: 19px;
+  font-weight: 600;
+}
+
+#root .settings-card-header p,
+#root .settings-panel-header p,
+#root .settings-section-header p {
+  margin: 0;
+  color: #1c1c1c;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* SETTINGS ICONS */
+
+#root .settings-icon,
+#root .settings-card-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+  background: #fffdf8;
+  border: 1px solid #806039;
+  border-radius: 11px;
+  color: #1c1c1c;
+}
+
+/* =====================================
+   SETTINGS FORM
+===================================== */
+
+#root .settings-form,
+#root .settings-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+#root .settings-field,
+#root .settings-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+}
+
+#root .settings-page label,
+#root .settings-management label {
+  color: #1c1c1c;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+#root .settings-field label,
+#root .settings-input-group label {
+  display: block;
+  margin-bottom: 4px;
+}
+
+/* INPUTS AND DROPDOWNS */
+
+#root .settings-page input:not([type="checkbox"]):not([type="radio"]),
+#root .settings-management input:not([type="checkbox"]):not([type="radio"]),
+#root .settings-page select,
+#root .settings-management select,
+#root .settings-page textarea {
+  width: 100%;
+  min-width: 0;
+  min-height: 45px;
+  padding: 12px 14px;
+  box-sizing: border-box;
+  background: #fffdf8;
+  border: 1px solid #59452e;
+  border-radius: 8px;
+  color: #1c1c1c;
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+  transition: border-color 0.25s ease;
+}
+
+#root .settings-page input:focus,
+#root .settings-page select:focus,
+#root .settings-page textarea:focus,
+#root .settings-management input:focus,
+#root .settings-management select:focus {
+  border-color: #d4af70;
+  box-shadow: 0 0 0 3px rgba(212, 175, 112, 0.08);
+}
+
+#root .settings-page input::placeholder {
+  color: #81776b;
+}
+
+#root .settings-page select {
+  cursor: pointer;
+  color-scheme: dark;
+}
+
+#root .settings-page input:disabled,
+#root .settings-page select:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+#root .settings-page .full-width,
+#root .settings-full-width {
+  grid-column: 1 / -1;
+}
+
+/* =====================================
+   NOTIFICATION PREFERENCES
+===================================== */
+
+#root .settings-option,
+#root .settings-row,
+#root .settings-toggle-row,
+#root .notification-setting {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 17px 0;
+  border-bottom: 1px solid #493b2b;
+}
+
+#root .settings-option:last-child,
+#root .settings-row:last-child,
+#root .settings-toggle-row:last-child {
+  border-bottom: none;
+}
+
+#root .settings-option h3,
+#root .settings-row h3,
+#root .settings-toggle-row h3,
+#root .notification-setting h3 {
+  margin: 0 0 7px;
+  color: #1c1c1c;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+#root .settings-option p,
+#root .settings-row p,
+#root .settings-toggle-row p,
+#root .notification-setting p {
+  margin: 0;
+  color: #1c1c1c;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* =====================================
+   CHECKBOX AND TOGGLE SWITCH
+===================================== */
+
+#root .settings-page input[type="checkbox"],
+#root .settings-management input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  accent-color: #d4af70;
+  cursor: pointer;
+}
+
+/* CUSTOM TOGGLE BUTTON */
+
+#root .settings-toggle,
+#root .settings-page button.toggle-switch {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  width: 46px;
+  height: 25px;
+  padding: 0;
+  flex-shrink: 0;
+  background: #fffdf8;
+  border: 1px solid #665034;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+#root .settings-toggle::after,
+#root .settings-page button.toggle-switch::after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 17px;
+  height: 17px;
+  background: #b9b0a3;
+  border-radius: 50%;
+  transition: 0.25s ease;
+}
+
+/* ACTIVE TOGGLE */
+
+#root .settings-toggle.active,
+#root .settings-toggle.on,
+#root .settings-toggle[aria-checked="true"],
+#root .settings-page button.toggle-switch.active,
+#root .settings-page button.toggle-switch[aria-checked="true"] {
+  background: #d4af70;
+  border-color: #d4af70;
+}
+
+#root .settings-toggle.active::after,
+#root .settings-toggle.on::after,
+#root .settings-toggle[aria-checked="true"]::after,
+#root .settings-page button.toggle-switch.active::after,
+#root .settings-page button.toggle-switch[aria-checked="true"]::after {
+  transform: translateX(21px);
+  background: #fffdf8;
+}
+
+/* =====================================
+   THEME SETTINGS
+===================================== */
+
+#root .settings-theme-options,
+#root .theme-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 15px;
+}
+
+#root .settings-page .theme-option {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 18px;
+  background: #fffdf8;
+  border: 1px solid #59452e;
+  border-radius: 10px;
+  color: #1c1c1c;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+#root .settings-page .theme-option.active {
+  background: #fffdf8;
+  border-color: #d4af70;
+  color: #1c1c1c;
+}
+
+/* =====================================
+   SAVE AND RESET BUTTONS
+===================================== */
+
+#root .settings-actions,
+#root .settings-footer,
+#root .settings-buttons {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 20px;
+  margin-top: 15px;
+  background: #fffdf8;
+  border: 1px solid #493b2b;
+  border-radius: 12px;
+}
+
+/* SAVE SETTINGS */
+
+#root .settings-save-btn,
+#root .save-settings-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 22px;
+  background: linear-gradient(
+    135deg,
+    #e4c58d,
+    #b58a4c
+  );
+  border: 1px solid #d4af70;
+  border-radius: 9px;
+  color: #17120c;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+#root .settings-save-btn:hover,
+#root .save-settings-btn:hover {
+  filter: brightness(1.12);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(212, 175, 112, 0.15);
+}
+
+/* RESET SETTINGS */
+
+#root .settings-reset-btn,
+#root .reset-settings-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 22px;
+  background: rgba(255,255,255,0.1);
+  border: 1px solid #854444;
+  border-radius: 9px;
+  color: #1c1c1c;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+#root .settings-reset-btn:hover,
+#root .reset-settings-btn:hover {
+  background: rgba(255,255,255,0.22);
+  border-color: #f87171;
+}
+
+/* =====================================
+   SUCCESS AND ERROR MESSAGES
+===================================== */
+
+#root .settings-success,
+#root .settings-success-message,
+#root .settings-saved-message {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px;
+  margin-bottom: 20px;
+  background: #fffdf8;
+  border: 1px solid #345b42;
+  border-radius: 9px;
+  color: #1c1c1c;
+  font-size: 13px;
+  animation: settingsMessageOpen 0.3s ease;
+}
+
+@keyframes settingsMessageOpen {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#root .settings-error,
+#root .settings-error-message {
+  padding: 15px;
+  margin-bottom: 18px;
+  background: #fffdf8;
+  border: 1px solid #854444;
+  border-radius: 9px;
+  color: #1c1c1c;
+  font-size: 13px;
+}
+
+/* =====================================
+   SYSTEM INFORMATION
+===================================== */
+
+#root .settings-info,
+#root .settings-system-info {
+  padding: 18px;
+  margin-top: 20px;
+  background: #fffdf8;
+  border: 1px solid #493b2b;
+  border-radius: 10px;
+}
+
+#root .settings-info p,
+#root .settings-system-info p {
+  color: #1c1c1c;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+#root .settings-info-row {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #352b20;
+}
+
+#root .settings-info-row:last-child {
+  border-bottom: none;
+}
+
+#root .settings-info-row span {
+  color: #1c1c1c;
+  font-size: 13px;
+}
+
+#root .settings-info-row strong {
+  color: #1c1c1c;
+  font-size: 13px;
+}
+
+/* ACCESSIBILITY */
+
+#root .settings-page button:focus-visible,
+#root .settings-management button:focus-visible {
+  outline: 2px solid #d4af70;
+  outline-offset: 3px;
+}
+
+#root .settings-page button:disabled,
+#root .settings-management button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 1100px) {
+  #root .settings-grid,
+  #root .settings-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  #root .settings-header,
+  #root .settings-heading {
+    padding: 20px;
+  }
+
+  #root .settings-card,
+  #root .settings-panel,
+  #root .settings-section {
+    padding: 18px;
+  }
+
+  #root .settings-form,
+  #root .settings-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  #root .settings-actions,
+  #root .settings-footer,
+  #root .settings-buttons {
+    justify-content: stretch;
+  }
+
+  #root .settings-save-btn,
+  #root .save-settings-btn,
+  #root .settings-reset-btn,
+  #root .reset-settings-btn {
+    flex: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #root .settings-page *,
+  #root .settings-management * {
+    animation: none;
+    transition: none;
+  }
+
+  #root .settings-save-btn:hover,
+  #root .save-settings-btn:hover {
+    transform: none;
+  }
+}

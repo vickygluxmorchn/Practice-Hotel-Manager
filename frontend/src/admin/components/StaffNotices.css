@@ -1,0 +1,46 @@
+.staff-notices {
+  position:fixed !important; right:18px !important; left:auto !important;
+  bottom:18px !important; top:auto !important; z-index:120 !important;
+  display:grid !important; grid-auto-flow:row !important; gap:8px !important;
+  justify-items:stretch !important;
+  width:min(340px,calc(100vw - 36px)) !important;
+  max-width:calc(100vw - 36px) !important; min-width:0 !important;
+  box-sizing:border-box !important; pointer-events:none;
+}
+.staff-notices > * { pointer-events:auto; min-width:0; max-width:100%; box-sizing:border-box; }
+.staff-notices .staff-notices-panel {
+  width:100% !important; max-width:100% !important; min-width:0 !important;
+  margin:0 !important; padding:10px 14px !important;
+  overflow:hidden; border:1px solid #5b4a33; border-radius:14px;
+  background:#fffdf8; color:#1c1c1c; box-shadow:0 16px 38px rgba(255,255,255,0.32);
+}
+.staff-notices .staff-notices-panel summary {
+  display:flex; align-items:center; justify-content:space-between;
+  gap:10px; cursor:pointer; font-weight:600; list-style:none;
+  white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
+}
+.staff-notices .staff-notices-panel summary::-webkit-details-marker { display:none; }
+.staff-notices .staff-notices-panel summary b {
+  flex:0 0 auto; margin-left:auto; background:#d9a441; color: #1c1c1c;
+  border-radius:999px; padding:1px 8px; font-size:12px;
+}
+.staff-notices .staff-notices-list {
+  max-height:min(38vh,320px); overflow:auto; margin-top:10px;
+  display:grid; gap:8px;
+}
+.staff-notices .staff-notices-list > div { padding:9px; border-radius:10px; }
+.staff-notices .staff-notices-list .unread { background:#fffdf8; }
+.staff-notices .staff-notices-list span { display:block; font-size:12px; opacity:.82; overflow-wrap:anywhere; }
+.staff-notices .staff-toast {
+  width:100% !important; max-width:100% !important; min-width:0 !important;
+  box-sizing:border-box; background:#fffdf8; color:#1c1c1c;
+  border-left:4px solid #d9a441; border-radius:12px; padding:12px 14px;
+  box-shadow:0 16px 30px -18px #fffdf8; animation:staff-in .4s ease both;
+  overflow-wrap:anywhere;
+}
+.staff-notices .staff-toast span { display:block; font-size:12px; opacity:.85; margin:4px 0; }
+.staff-notices .staff-toast button { background:none; border:0; color:#1c1c1c; cursor:pointer; padding:0; font-weight:600; }
+@keyframes staff-in { from { opacity:0; transform:translateX(18px); } to { opacity:1; transform:none; } }
+@media(max-width:560px) {
+  .staff-notices { right:12px !important; bottom:12px !important; width:min(320px,calc(100vw - 24px)) !important; }
+}
