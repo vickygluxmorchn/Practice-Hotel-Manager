@@ -1,7 +1,7 @@
 // Staff API. Must end in /api/ops/ (sign-in is at /api/ops/token/).
-const base = import.meta.env.VITE_API_URL
+const rawBase = import.meta.env.VITE_API_URL
   || (import.meta.env.DEV ? 'http://127.0.0.1:8000/api/ops/' : '/api/ops/');
-
+const base = new URL(rawBase, window.location.origin).href;
 function readableError(status, path, text) {
   let message = '';
   try {
@@ -24,8 +24,8 @@ function readableError(status, path, text) {
 
 export async function api(path, method = 'GET', data, retry = true) {
   const token = sessionStorage.getItem('access_token');
-  const url = new URL(path, base);
-  if (url.origin !== new URL(base).origin) throw Error('Invalid API origin');
+  const url = new URL(path, rawBase);
+  if (url.origin !== new URL(rawBase).origin) throw Error('Invalid API origin');
   const res = await fetch(url, {
     method,
     headers: { 'Content-Type': 'application/json', ...(token ? { Authorization: `Bearer ${token}` } : {}) },
