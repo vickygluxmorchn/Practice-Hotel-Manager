@@ -1,0 +1,2816 @@
+{
+  "_comment": "Starter menu for Luxmor Restaurant, generated from the original frontend dummyData.js. Run: python manage.py seed_menu",
+  "categories": [
+    {
+      "name": "Coffee",
+      "display_order": 21,
+      "show_in_menu": false
+    },
+    {
+      "name": "Savory",
+      "display_order": 20,
+      "show_in_menu": false
+    },
+    {
+      "name": "Bakery",
+      "display_order": 1,
+      "show_in_menu": true
+    },
+    {
+      "name": "Tea & Matcha",
+      "display_order": 22,
+      "show_in_menu": false
+    },
+    {
+      "name": "Soups",
+      "display_order": 2,
+      "show_in_menu": true
+    },
+    {
+      "name": "Starters",
+      "display_order": 3,
+      "show_in_menu": true
+    },
+    {
+      "name": "Main Course",
+      "display_order": 4,
+      "show_in_menu": true
+    },
+    {
+      "name": "Breads",
+      "display_order": 5,
+      "show_in_menu": true
+    },
+    {
+      "name": "Pizza",
+      "display_order": 7,
+      "show_in_menu": true
+    },
+    {
+      "name": "Pasta",
+      "display_order": 8,
+      "show_in_menu": true
+    },
+    {
+      "name": "Desserts",
+      "display_order": 9,
+      "show_in_menu": true
+    },
+    {
+      "name": "Beverages",
+      "display_order": 10,
+      "show_in_menu": true
+    },
+    {
+      "name": "Gravy",
+      "display_order": 6,
+      "show_in_menu": true
+    }
+  ],
+  "items": [
+    {
+      "name": "Signature Caramel Macchiato",
+      "category": "Beverages",
+      "description": "Rich espresso layered with steamed milk and artisanal salted caramel.",
+      "emoji": "☕",
+      "base_price": "220",
+      "display_order": 1,
+      "customization_groups": [
+        {
+          "name": "Size",
+          "type": "single",
+          "display_order": 1,
+          "options": [
+            {
+              "code": "sz-reg",
+              "label": "Regular",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "sz-lrg",
+              "label": "Large",
+              "price": "50",
+              "display_order": 2
+            }
+          ]
+        },
+        {
+          "name": "Milk",
+          "type": "single",
+          "display_order": 2,
+          "options": [
+            {
+              "code": "mk-whole",
+              "label": "Whole Milk",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "mk-oat",
+              "label": "Oat Milk",
+              "price": "45",
+              "display_order": 2
+            },
+            {
+              "code": "mk-almond",
+              "label": "Almond Milk",
+              "price": "45",
+              "display_order": 3
+            }
+          ]
+        },
+        {
+          "name": "Add-ons",
+          "type": "multi",
+          "display_order": 3,
+          "options": [
+            {
+              "code": "ad-shot",
+              "label": "Extra Espresso Shot",
+              "price": "40",
+              "display_order": 1
+            },
+            {
+              "code": "ad-whip",
+              "label": "Whipped Cream",
+              "price": "30",
+              "display_order": 2
+            }
+          ]
+        }
+      ],
+      "is_veg": true,
+      "image_url": "/menu-images/signature-caramel-macchiato.svg"
+    },
+    {
+      "name": "Truffle Mushroom Panini",
+      "category": "Savory",
+      "description": "Grilled sourdough panini with roasted mushrooms, mozzarella & truffle oil.",
+      "emoji": "🥪",
+      "base_price": "310",
+      "display_order": 2,
+      "customization_groups": [
+        {
+          "name": "Bread",
+          "type": "single",
+          "display_order": 1,
+          "options": [
+            {
+              "code": "br-sour",
+              "label": "Sourdough",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "br-multi",
+              "label": "Multigrain",
+              "price": "20",
+              "display_order": 2
+            }
+          ]
+        },
+        {
+          "name": "Add-ons",
+          "type": "multi",
+          "display_order": 2,
+          "options": [
+            {
+              "code": "ad-cheese",
+              "label": "Extra Mozzarella",
+              "price": "45",
+              "display_order": 1
+            },
+            {
+              "code": "ad-fries",
+              "label": "Side Herb Fries",
+              "price": "80",
+              "display_order": 2
+            }
+          ]
+        }
+      ],
+      "is_veg": true,
+      "image_url": "/menu-images/truffle-mushroom-panini.svg"
+    },
+    {
+      "name": "Belgian Chocolate Croissant",
+      "category": "Bakery",
+      "description": "Flaky butter croissant filled with warm 70% dark Belgian chocolate.",
+      "emoji": "🥐",
+      "base_price": "180",
+      "display_order": 3,
+      "customization_groups": [
+        {
+          "name": "Serving",
+          "type": "single",
+          "display_order": 1,
+          "options": [
+            {
+              "code": "sv-warm",
+              "label": "Served Warm",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "sv-room",
+              "label": "Room Temperature",
+              "price": "0",
+              "display_order": 2
+            }
+          ]
+        },
+        {
+          "name": "Add-ons",
+          "type": "multi",
+          "display_order": 2,
+          "options": [
+            {
+              "code": "ad-drizzle",
+              "label": "Hazelnut Drizzle",
+              "price": "35",
+              "display_order": 1
+            },
+            {
+              "code": "ad-icecream",
+              "label": "Vanilla Gelato Scoop",
+              "price": "70",
+              "display_order": 2
+            }
+          ]
+        }
+      ],
+      "is_veg": true,
+      "image_url": "/menu-images/belgian-chocolate-croissant.svg"
+    },
+    {
+      "name": "Iced Matcha Oat Latte",
+      "category": "Beverages",
+      "description": "Ceremonial grade Japanese matcha whisked over ice with creamy oat milk.",
+      "emoji": "🍵",
+      "base_price": "260",
+      "display_order": 4,
+      "customization_groups": [
+        {
+          "name": "Sweetness",
+          "type": "single",
+          "display_order": 1,
+          "options": [
+            {
+              "code": "sw-reg",
+              "label": "Regular Sweet",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "sw-less",
+              "label": "Less Sugar",
+              "price": "0",
+              "display_order": 2
+            },
+            {
+              "code": "sw-none",
+              "label": "Unsweetened",
+              "price": "0",
+              "display_order": 3
+            }
+          ]
+        },
+        {
+          "name": "Add-ons",
+          "type": "multi",
+          "display_order": 2,
+          "options": [
+            {
+              "code": "ad-boba",
+              "label": "Brown Sugar Boba",
+              "price": "60",
+              "display_order": 1
+            }
+          ]
+        }
+      ],
+      "is_veg": true,
+      "image_url": "/menu-images/iced-matcha-oat-latte.svg"
+    },
+    {
+      "name": "Tomato Basil Soup",
+      "category": "Soups",
+      "description": "Slow-cooked tomatoes with fresh basil and a touch of cream.",
+      "emoji": "🍅",
+      "base_price": "160",
+      "display_order": 5,
+      "customization_groups": [
+        {
+          "name": "Bowl Size",
+          "type": "single",
+          "display_order": 1,
+          "options": [
+            {
+              "code": "tomato-basil-soup-bowl-size-regular",
+              "label": "Regular",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "tomato-basil-soup-bowl-size-large",
+              "label": "Large",
+              "price": "60",
+              "display_order": 2
+            }
+          ]
+        },
+        {
+          "name": "Toppings",
+          "type": "multi",
+          "display_order": 2,
+          "options": [
+            {
+              "code": "tomato-basil-soup-toppings-croutons",
+              "label": "Croutons",
+              "price": "20",
+              "display_order": 1
+            },
+            {
+              "code": "tomato-basil-soup-toppings-cheese-shavings",
+              "label": "Cheese shavings",
+              "price": "30",
+              "display_order": 2
+            },
+            {
+              "code": "tomato-basil-soup-toppings-cream-swirl",
+              "label": "Cream swirl",
+              "price": "25",
+              "display_order": 3
+            }
+          ]
+        }
+      ],
+      "is_veg": true,
+      "image_url": "/menu-images/tomato-basil-soup.svg"
+    },
+    {
+      "name": "Sweet Corn Chicken Soup",
+      "category": "Soups",
+      "description": "Classic sweet corn soup with shredded chicken and egg.",
+      "emoji": "🍲",
+      "base_price": "180",
+      "display_order": 6,
+      "customization_groups": [
+        {
+          "name": "Bowl Size",
+          "type": "single",
+          "display_order": 1,
+          "options": [
+            {
+              "code": "sweet-corn-chicken-soup-bowl-size-regular",
+              "label": "Regular",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "sweet-corn-chicken-soup-bowl-size-large",
+              "label": "Large",
+              "price": "60",
+              "display_order": 2
+            }
+          ]
+        },
+        {
+          "name": "Spice Level",
+          "type": "single",
+          "display_order": 2,
+          "options": [
+            {
+              "code": "sweet-corn-chicken-soup-spice-level-mild",
+              "label": "Mild",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "sweet-corn-chicken-soup-spice-level-medium",
+              "label": "Medium",
+              "price": "0",
+              "display_order": 2
+            },
+            {
+              "code": "sweet-corn-chicken-soup-spice-level-spicy",
+              "label": "Spicy",
+              "price": "0",
+              "display_order": 3
+            }
+          ]
+        },
+        {
+          "name": "Add-ons",
+          "type": "multi",
+          "display_order": 3,
+          "options": [
+            {
+              "code": "sweet-corn-chicken-soup-add-ons-extra-chicken",
+              "label": "Extra chicken",
+              "price": "60",
+              "display_order": 1
+            },
+            {
+              "code": "sweet-corn-chicken-soup-add-ons-boiled-egg",
+              "label": "Boiled egg",
+              "price": "30",
+              "display_order": 2
+            }
+          ]
+        }
+      ],
+      "is_veg": false,
+      "image_url": "/menu-images/sweet-corn-chicken-soup.svg"
+    },
+    {
+      "name": "Hot & Sour Veg Soup",
+      "category": "Soups",
+      "description": "Tangy and spicy vegetable soup with soy and vinegar.",
+      "emoji": "🥣",
+      "base_price": "170",
+      "display_order": 7,
+      "customization_groups": [
+        {
+          "name": "Bowl Size",
+          "type": "single",
+          "display_order": 1,
+          "options": [
+            {
+              "code": "hot-sour-veg-soup-bowl-size-regular",
+              "label": "Regular",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "hot-sour-veg-soup-bowl-size-large",
+              "label": "Large",
+              "price": "60",
+              "display_order": 2
+            }
+          ]
+        },
+        {
+          "name": "Spice Level",
+          "type": "single",
+          "display_order": 2,
+          "options": [
+            {
+              "code": "hot-sour-veg-soup-spice-level-mild",
+              "label": "Mild",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "hot-sour-veg-soup-spice-level-medium",
+              "label": "Medium",
+              "price": "0",
+              "display_order": 2
+            },
+            {
+              "code": "hot-sour-veg-soup-spice-level-spicy",
+              "label": "Spicy",
+              "price": "0",
+              "display_order": 3
+            }
+          ]
+        },
+        {
+          "name": "Add-ons",
+          "type": "multi",
+          "display_order": 3,
+          "options": [
+            {
+              "code": "hot-sour-veg-soup-add-ons-crispy-noodles",
+              "label": "Crispy noodles",
+              "price": "40",
+              "display_order": 1
+            },
+            {
+              "code": "hot-sour-veg-soup-add-ons-paneer-cubes",
+              "label": "Paneer cubes",
+              "price": "60",
+              "display_order": 2
+            }
+          ]
+        }
+      ],
+      "is_veg": true,
+      "image_url": "/menu-images/hot-sour-veg-soup.svg"
+    },
+    {
+      "name": "Paneer Tikka",
+      "category": "Starters",
+      "description": "Cubes of paneer marinated in spiced yoghurt and grilled in the tandoor.",
+      "emoji": "🧀",
+      "base_price": "280",
+      "display_order": 8,
+      "customization_groups": [
+        {
+          "name": "Portion",
+          "type": "single",
+          "display_order": 1,
+          "options": [
+            {
+              "code": "paneer-tikka-portion-half-6-pcs",
+              "label": "Half (6 pcs)",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "paneer-tikka-portion-full-12-pcs",
+              "label": "Full (12 pcs)",
+              "price": "150",
+              "display_order": 2
+            }
+          ]
+        },
+        {
+          "name": "Spice Level",
+          "type": "single",
+          "display_order": 2,
+          "options": [
+            {
+              "code": "paneer-tikka-spice-level-mild",
+              "label": "Mild",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "paneer-tikka-spice-level-medium",
+              "label": "Medium",
+              "price": "0",
+              "display_order": 2
+            },
+            {
+              "code": "paneer-tikka-spice-level-spicy",
+              "label": "Spicy",
+              "price": "0",
+              "display_order": 3
+            }
+          ]
+        },
+        {
+          "name": "Add-ons",
+          "type": "multi",
+          "display_order": 3,
+          "options": [
+            {
+              "code": "paneer-tikka-add-ons-mint-chutney",
+              "label": "Mint chutney",
+              "price": "15",
+              "display_order": 1
+            },
+            {
+              "code": "paneer-tikka-add-ons-onion-salad",
+              "label": "Onion salad",
+              "price": "20",
+              "display_order": 2
+            }
+          ]
+        }
+      ],
+      "is_veg": true,
+      "image_url": "/menu-images/paneer-tikka.svg"
+    },
+    {
+      "name": "Chilli Chicken",
+      "category": "Starters",
+      "description": "Crispy chicken tossed with green chillies, peppers and soy.",
+      "emoji": "🌶️",
+      "base_price": "300",
+      "display_order": 9,
+      "customization_groups": [
+        {
+          "name": "Portion",
+          "type": "single",
+          "display_order": 1,
+          "options": [
+            {
+              "code": "chilli-chicken-portion-half",
+              "label": "Half",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "chilli-chicken-portion-full",
+              "label": "Full",
+              "price": "160",
+              "display_order": 2
+            }
+          ]
+        },
+        {
+          "name": "Spice Level",
+          "type": "single",
+          "display_order": 2,
+          "options": [
+            {
+              "code": "chilli-chicken-spice-level-mild",
+              "label": "Mild",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "chilli-chicken-spice-level-medium",
+              "label": "Medium",
+              "price": "0",
+              "display_order": 2
+            },
+            {
+              "code": "chilli-chicken-spice-level-spicy",
+              "label": "Spicy",
+              "price": "0",
+              "display_order": 3
+            }
+          ]
+        },
+        {
+          "name": "Add-ons",
+          "type": "multi",
+          "display_order": 3,
+          "options": [
+            {
+              "code": "chilli-chicken-add-ons-extra-gravy",
+              "label": "Extra gravy",
+              "price": "30",
+              "display_order": 1
+            },
+            {
+              "code": "chilli-chicken-add-ons-extra-spring-onions",
+              "label": "Extra spring onions",
+              "price": "10",
+              "display_order": 2
+            }
+          ]
+        }
+      ],
+      "is_veg": false,
+      "image_url": "/menu-images/chilli-chicken.svg"
+    },
+    {
+      "name": "Veg Spring Rolls",
+      "category": "Starters",
+      "description": "Crisp rolls filled with stir-fried vegetables.",
+      "emoji": "🥢",
+      "base_price": "190",
+      "display_order": 10,
+      "customization_groups": [
+        {
+          "name": "Quantity",
+          "type": "single",
+          "display_order": 1,
+          "options": [
+            {
+              "code": "veg-spring-rolls-quantity-4-pcs",
+              "label": "4 pcs",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "veg-spring-rolls-quantity-8-pcs",
+              "label": "8 pcs",
+              "price": "170",
+              "display_order": 2
+            }
+          ]
+        },
+        {
+          "name": "Dip",
+          "type": "multi",
+          "display_order": 2,
+          "options": [
+            {
+              "code": "veg-spring-rolls-dip-schezwan-dip",
+              "label": "Schezwan dip",
+              "price": "25",
+              "display_order": 1
+            },
+            {
+              "code": "veg-spring-rolls-dip-sweet-chilli-dip",
+              "label": "Sweet chilli dip",
+              "price": "20",
+              "display_order": 2
+            }
+          ]
+        }
+      ],
+      "is_veg": true,
+      "image_url": "/menu-images/veg-spring-rolls.svg"
+    },
+    {
+      "name": "Paneer Butter Masala",
+      "category": "Gravy",
+      "description": "Paneer in a rich, buttery tomato and cashew gravy.",
+      "emoji": "🍛",
+      "base_price": "320",
+      "display_order": 11,
+      "customization_groups": [
+        {
+          "name": "Spice Level",
+          "type": "single",
+          "display_order": 1,
+          "options": [
+            {
+              "code": "paneer-butter-masala-spice-level-mild",
+              "label": "Mild",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "paneer-butter-masala-spice-level-medium",
+              "label": "Medium",
+              "price": "0",
+              "display_order": 2
+            },
+            {
+              "code": "paneer-butter-masala-spice-level-spicy",
+              "label": "Spicy",
+              "price": "0",
+              "display_order": 3
+            }
+          ]
+        },
+        {
+          "name": "Portion",
+          "type": "single",
+          "display_order": 2,
+          "options": [
+            {
+              "code": "paneer-butter-masala-portion-regular",
+              "label": "Regular",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "paneer-butter-masala-portion-large",
+              "label": "Large",
+              "price": "160",
+              "display_order": 2
+            }
+          ]
+        },
+        {
+          "name": "Add-ons",
+          "type": "multi",
+          "display_order": 3,
+          "options": [
+            {
+              "code": "paneer-butter-masala-add-ons-extra-paneer",
+              "label": "Extra paneer",
+              "price": "80",
+              "display_order": 1
+            },
+            {
+              "code": "paneer-butter-masala-add-ons-extra-gravy",
+              "label": "Extra gravy",
+              "price": "50",
+              "display_order": 2
+            },
+            {
+              "code": "paneer-butter-masala-add-ons-butter-dollop",
+              "label": "Butter dollop",
+              "price": "15",
+              "display_order": 3
+            }
+          ]
+        }
+      ],
+      "is_veg": true,
+      "image_url": "/menu-images/paneer-butter-masala.svg"
+    },
+    {
+      "name": "Dal Makhani",
+      "category": "Gravy",
+      "description": "Black lentils slow-cooked overnight with butter and cream.",
+      "emoji": "🫘",
+      "base_price": "260",
+      "display_order": 12,
+      "customization_groups": [
+        {
+          "name": "Spice Level",
+          "type": "single",
+          "display_order": 1,
+          "options": [
+            {
+              "code": "dal-makhani-spice-level-mild",
+              "label": "Mild",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "dal-makhani-spice-level-medium",
+              "label": "Medium",
+              "price": "0",
+              "display_order": 2
+            },
+            {
+              "code": "dal-makhani-spice-level-spicy",
+              "label": "Spicy",
+              "price": "0",
+              "display_order": 3
+            }
+          ]
+        },
+        {
+          "name": "Portion",
+          "type": "single",
+          "display_order": 2,
+          "options": [
+            {
+              "code": "dal-makhani-portion-regular",
+              "label": "Regular",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "dal-makhani-portion-large",
+              "label": "Large",
+              "price": "140",
+              "display_order": 2
+            }
+          ]
+        },
+        {
+          "name": "Add-ons",
+          "type": "multi",
+          "display_order": 3,
+          "options": [
+            {
+              "code": "dal-makhani-add-ons-extra-butter",
+              "label": "Extra butter",
+              "price": "20",
+              "display_order": 1
+            },
+            {
+              "code": "dal-makhani-add-ons-cream-swirl",
+              "label": "Cream swirl",
+              "price": "30",
+              "display_order": 2
+            }
+          ]
+        }
+      ],
+      "is_veg": true,
+      "image_url": "/menu-images/dal-makhani.svg"
+    },
+    {
+      "name": "Kadai Chicken",
+      "category": "Gravy",
+      "description": "Chicken cooked with onion, capsicum and kadai masala.",
+      "emoji": "🍗",
+      "base_price": "340",
+      "display_order": 13,
+      "customization_groups": [
+        {
+          "name": "Spice Level",
+          "type": "single",
+          "display_order": 1,
+          "options": [
+            {
+              "code": "kadai-chicken-spice-level-mild",
+              "label": "Mild",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "kadai-chicken-spice-level-medium",
+              "label": "Medium",
+              "price": "0",
+              "display_order": 2
+            },
+            {
+              "code": "kadai-chicken-spice-level-spicy",
+              "label": "Spicy",
+              "price": "0",
+              "display_order": 3
+            }
+          ]
+        },
+        {
+          "name": "Portion",
+          "type": "single",
+          "display_order": 2,
+          "options": [
+            {
+              "code": "kadai-chicken-portion-regular",
+              "label": "Regular",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "kadai-chicken-portion-large",
+              "label": "Large",
+              "price": "180",
+              "display_order": 2
+            }
+          ]
+        },
+        {
+          "name": "Add-ons",
+          "type": "multi",
+          "display_order": 3,
+          "options": [
+            {
+              "code": "kadai-chicken-add-ons-extra-gravy",
+              "label": "Extra gravy",
+              "price": "50",
+              "display_order": 1
+            },
+            {
+              "code": "kadai-chicken-add-ons-extra-chicken",
+              "label": "Extra chicken",
+              "price": "120",
+              "display_order": 2
+            }
+          ]
+        }
+      ],
+      "is_veg": false,
+      "image_url": "/menu-images/kadai-chicken.svg"
+    },
+    {
+      "name": "Veg Kofta Curry",
+      "category": "Gravy",
+      "description": "Soft vegetable and paneer dumplings in a creamy tomato gravy.",
+      "emoji": "🥘",
+      "base_price": "300",
+      "display_order": 14,
+      "customization_groups": [
+        {
+          "name": "Spice Level",
+          "type": "single",
+          "display_order": 1,
+          "options": [
+            {
+              "code": "veg-kofta-curry-spice-level-mild",
+              "label": "Mild",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "veg-kofta-curry-spice-level-medium",
+              "label": "Medium",
+              "price": "0",
+              "display_order": 2
+            },
+            {
+              "code": "veg-kofta-curry-spice-level-spicy",
+              "label": "Spicy",
+              "price": "0",
+              "display_order": 3
+            }
+          ]
+        },
+        {
+          "name": "Portion",
+          "type": "single",
+          "display_order": 2,
+          "options": [
+            {
+              "code": "veg-kofta-curry-portion-regular",
+              "label": "Regular",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "veg-kofta-curry-portion-large",
+              "label": "Large",
+              "price": "150",
+              "display_order": 2
+            }
+          ]
+        },
+        {
+          "name": "Add-ons",
+          "type": "multi",
+          "display_order": 3,
+          "options": [
+            {
+              "code": "veg-kofta-curry-add-ons-extra-gravy",
+              "label": "Extra gravy",
+              "price": "50",
+              "display_order": 1
+            },
+            {
+              "code": "veg-kofta-curry-add-ons-cheese-cubes",
+              "label": "Cheese cubes",
+              "price": "40",
+              "display_order": 2
+            }
+          ]
+        }
+      ],
+      "is_veg": true,
+      "image_url": "/menu-images/veg-kofta-curry.svg"
+    },
+    {
+      "name": "Garlic Naan",
+      "category": "Breads",
+      "description": "Leavened bread brushed with garlic and coriander.",
+      "emoji": "🫓",
+      "base_price": "80",
+      "display_order": 15,
+      "customization_groups": [
+        {
+          "name": "Topping",
+          "type": "single",
+          "display_order": 1,
+          "options": [
+            {
+              "code": "garlic-naan-topping-plain",
+              "label": "Plain",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "garlic-naan-topping-butter",
+              "label": "Butter",
+              "price": "10",
+              "display_order": 2
+            },
+            {
+              "code": "garlic-naan-topping-cheese",
+              "label": "Cheese",
+              "price": "40",
+              "display_order": 3
+            }
+          ]
+        },
+        {
+          "name": "Add-ons",
+          "type": "multi",
+          "display_order": 2,
+          "options": [
+            {
+              "code": "garlic-naan-add-ons-extra-garlic",
+              "label": "Extra garlic",
+              "price": "10",
+              "display_order": 1
+            },
+            {
+              "code": "garlic-naan-add-ons-chilli-flakes",
+              "label": "Chilli flakes",
+              "price": "5",
+              "display_order": 2
+            }
+          ]
+        }
+      ],
+      "is_veg": true,
+      "image_url": "/menu-images/garlic-naan.svg"
+    },
+    {
+      "name": "Butter Naan",
+      "category": "Breads",
+      "description": "Soft tandoor-baked naan finished with butter.",
+      "emoji": "🫓",
+      "base_price": "60",
+      "display_order": 16,
+      "customization_groups": [
+        {
+          "name": "Quantity",
+          "type": "single",
+          "display_order": 1,
+          "options": [
+            {
+              "code": "butter-naan-quantity-1-piece",
+              "label": "1 piece",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "butter-naan-quantity-2-pieces",
+              "label": "2 pieces",
+              "price": "55",
+              "display_order": 2
+            }
+          ]
+        },
+        {
+          "name": "Add-ons",
+          "type": "multi",
+          "display_order": 2,
+          "options": [
+            {
+              "code": "butter-naan-add-ons-cheese",
+              "label": "Cheese",
+              "price": "40",
+              "display_order": 1
+            },
+            {
+              "code": "butter-naan-add-ons-garlic",
+              "label": "Garlic",
+              "price": "10",
+              "display_order": 2
+            }
+          ]
+        }
+      ],
+      "is_veg": true,
+      "image_url": "/menu-images/butter-naan.svg"
+    },
+    {
+      "name": "Tandoori Roti",
+      "category": "Breads",
+      "description": "Whole-wheat roti baked in the clay oven.",
+      "emoji": "🫓",
+      "base_price": "25",
+      "display_order": 17,
+      "customization_groups": [
+        {
+          "name": "Quantity",
+          "type": "single",
+          "display_order": 1,
+          "options": [
+            {
+              "code": "tandoori-roti-quantity-1-piece",
+              "label": "1 piece",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "tandoori-roti-quantity-2-pieces",
+              "label": "2 pieces",
+              "price": "25",
+              "display_order": 2
+            },
+            {
+              "code": "tandoori-roti-quantity-4-pieces",
+              "label": "4 pieces",
+              "price": "75",
+              "display_order": 3
+            }
+          ]
+        },
+        {
+          "name": "Add-ons",
+          "type": "multi",
+          "display_order": 2,
+          "options": [
+            {
+              "code": "tandoori-roti-add-ons-butter",
+              "label": "Butter",
+              "price": "10",
+              "display_order": 1
+            }
+          ]
+        }
+      ],
+      "is_veg": true,
+      "image_url": "/menu-images/tandoori-roti.svg"
+    },
+    {
+      "name": "Margherita Pizza",
+      "category": "Pizza",
+      "description": "Tomato sauce, fresh mozzarella and basil.",
+      "emoji": "🍕",
+      "base_price": "329",
+      "display_order": 18,
+      "customization_groups": [
+        {
+          "name": "Size",
+          "type": "single",
+          "display_order": 1,
+          "options": [
+            {
+              "code": "margherita-pizza-size-regular-10-in",
+              "label": "Regular (10 in)",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "margherita-pizza-size-medium-12-in",
+              "label": "Medium (12 in)",
+              "price": "120",
+              "display_order": 2
+            },
+            {
+              "code": "margherita-pizza-size-large-14-in",
+              "label": "Large (14 in)",
+              "price": "240",
+              "display_order": 3
+            }
+          ]
+        },
+        {
+          "name": "Crust",
+          "type": "single",
+          "display_order": 2,
+          "options": [
+            {
+              "code": "margherita-pizza-crust-hand-tossed",
+              "label": "Hand-tossed",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "margherita-pizza-crust-thin-crust",
+              "label": "Thin crust",
+              "price": "0",
+              "display_order": 2
+            },
+            {
+              "code": "margherita-pizza-crust-cheese-burst",
+              "label": "Cheese burst",
+              "price": "60",
+              "display_order": 3
+            }
+          ]
+        },
+        {
+          "name": "Toppings",
+          "type": "multi",
+          "display_order": 3,
+          "options": [
+            {
+              "code": "margherita-pizza-toppings-extra-cheese",
+              "label": "Extra cheese",
+              "price": "50",
+              "display_order": 1
+            },
+            {
+              "code": "margherita-pizza-toppings-olives",
+              "label": "Olives",
+              "price": "30",
+              "display_order": 2
+            },
+            {
+              "code": "margherita-pizza-toppings-jalape-os",
+              "label": "Jalapeños",
+              "price": "25",
+              "display_order": 3
+            },
+            {
+              "code": "margherita-pizza-toppings-mushrooms",
+              "label": "Mushrooms",
+              "price": "40",
+              "display_order": 4
+            }
+          ]
+        }
+      ],
+      "is_veg": true,
+      "image_url": "/menu-images/margherita-pizza.svg"
+    },
+    {
+      "name": "Paneer Tikka Pizza",
+      "category": "Pizza",
+      "description": "Tandoori paneer, onion and capsicum on a tomato base.",
+      "emoji": "🍕",
+      "base_price": "379",
+      "display_order": 19,
+      "customization_groups": [
+        {
+          "name": "Size",
+          "type": "single",
+          "display_order": 1,
+          "options": [
+            {
+              "code": "paneer-tikka-pizza-size-regular-10-in",
+              "label": "Regular (10 in)",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "paneer-tikka-pizza-size-medium-12-in",
+              "label": "Medium (12 in)",
+              "price": "120",
+              "display_order": 2
+            },
+            {
+              "code": "paneer-tikka-pizza-size-large-14-in",
+              "label": "Large (14 in)",
+              "price": "240",
+              "display_order": 3
+            }
+          ]
+        },
+        {
+          "name": "Crust",
+          "type": "single",
+          "display_order": 2,
+          "options": [
+            {
+              "code": "paneer-tikka-pizza-crust-hand-tossed",
+              "label": "Hand-tossed",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "paneer-tikka-pizza-crust-thin-crust",
+              "label": "Thin crust",
+              "price": "0",
+              "display_order": 2
+            },
+            {
+              "code": "paneer-tikka-pizza-crust-cheese-burst",
+              "label": "Cheese burst",
+              "price": "60",
+              "display_order": 3
+            }
+          ]
+        },
+        {
+          "name": "Toppings",
+          "type": "multi",
+          "display_order": 3,
+          "options": [
+            {
+              "code": "paneer-tikka-pizza-toppings-extra-paneer",
+              "label": "Extra paneer",
+              "price": "60",
+              "display_order": 1
+            },
+            {
+              "code": "paneer-tikka-pizza-toppings-onion",
+              "label": "Onion",
+              "price": "15",
+              "display_order": 2
+            },
+            {
+              "code": "paneer-tikka-pizza-toppings-capsicum",
+              "label": "Capsicum",
+              "price": "15",
+              "display_order": 3
+            },
+            {
+              "code": "paneer-tikka-pizza-toppings-olives",
+              "label": "Olives",
+              "price": "30",
+              "display_order": 4
+            }
+          ]
+        }
+      ],
+      "is_veg": true,
+      "image_url": "/menu-images/paneer-tikka-pizza.svg"
+    },
+    {
+      "name": "Chicken Pepperoni Pizza",
+      "category": "Pizza",
+      "description": "Spiced pepperoni and mozzarella on a tomato base.",
+      "emoji": "🍕",
+      "base_price": "429",
+      "display_order": 20,
+      "customization_groups": [
+        {
+          "name": "Size",
+          "type": "single",
+          "display_order": 1,
+          "options": [
+            {
+              "code": "chicken-pepperoni-pizza-size-regular-10-in",
+              "label": "Regular (10 in)",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "chicken-pepperoni-pizza-size-medium-12-in",
+              "label": "Medium (12 in)",
+              "price": "120",
+              "display_order": 2
+            },
+            {
+              "code": "chicken-pepperoni-pizza-size-large-14-in",
+              "label": "Large (14 in)",
+              "price": "240",
+              "display_order": 3
+            }
+          ]
+        },
+        {
+          "name": "Crust",
+          "type": "single",
+          "display_order": 2,
+          "options": [
+            {
+              "code": "chicken-pepperoni-pizza-crust-hand-tossed",
+              "label": "Hand-tossed",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "chicken-pepperoni-pizza-crust-thin-crust",
+              "label": "Thin crust",
+              "price": "0",
+              "display_order": 2
+            },
+            {
+              "code": "chicken-pepperoni-pizza-crust-cheese-burst",
+              "label": "Cheese burst",
+              "price": "60",
+              "display_order": 3
+            }
+          ]
+        },
+        {
+          "name": "Toppings",
+          "type": "multi",
+          "display_order": 3,
+          "options": [
+            {
+              "code": "chicken-pepperoni-pizza-toppings-extra-cheese",
+              "label": "Extra cheese",
+              "price": "50",
+              "display_order": 1
+            },
+            {
+              "code": "chicken-pepperoni-pizza-toppings-jalape-os",
+              "label": "Jalapeños",
+              "price": "25",
+              "display_order": 2
+            },
+            {
+              "code": "chicken-pepperoni-pizza-toppings-extra-pepperoni",
+              "label": "Extra pepperoni",
+              "price": "80",
+              "display_order": 3
+            }
+          ]
+        }
+      ],
+      "is_veg": false,
+      "image_url": "/menu-images/chicken-pepperoni-pizza.svg"
+    },
+    {
+      "name": "Penne Arrabbiata",
+      "category": "Pasta",
+      "description": "Penne in a fiery tomato and garlic sauce with chilli.",
+      "emoji": "🍝",
+      "base_price": "280",
+      "display_order": 21,
+      "customization_groups": [
+        {
+          "name": "Pasta Shape",
+          "type": "single",
+          "display_order": 1,
+          "options": [
+            {
+              "code": "penne-arrabbiata-pasta-shape-penne",
+              "label": "Penne",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "penne-arrabbiata-pasta-shape-fusilli",
+              "label": "Fusilli",
+              "price": "0",
+              "display_order": 2
+            },
+            {
+              "code": "penne-arrabbiata-pasta-shape-spaghetti",
+              "label": "Spaghetti",
+              "price": "0",
+              "display_order": 3
+            }
+          ]
+        },
+        {
+          "name": "Spice Level",
+          "type": "single",
+          "display_order": 2,
+          "options": [
+            {
+              "code": "penne-arrabbiata-spice-level-mild",
+              "label": "Mild",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "penne-arrabbiata-spice-level-medium",
+              "label": "Medium",
+              "price": "0",
+              "display_order": 2
+            },
+            {
+              "code": "penne-arrabbiata-spice-level-spicy",
+              "label": "Spicy",
+              "price": "0",
+              "display_order": 3
+            }
+          ]
+        },
+        {
+          "name": "Portion",
+          "type": "single",
+          "display_order": 3,
+          "options": [
+            {
+              "code": "penne-arrabbiata-portion-regular",
+              "label": "Regular",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "penne-arrabbiata-portion-large",
+              "label": "Large",
+              "price": "120",
+              "display_order": 2
+            }
+          ]
+        },
+        {
+          "name": "Add-ons",
+          "type": "multi",
+          "display_order": 4,
+          "options": [
+            {
+              "code": "penne-arrabbiata-add-ons-extra-cheese",
+              "label": "Extra cheese",
+              "price": "40",
+              "display_order": 1
+            },
+            {
+              "code": "penne-arrabbiata-add-ons-basil-pesto-drizzle",
+              "label": "Basil pesto drizzle",
+              "price": "35",
+              "display_order": 2
+            }
+          ]
+        }
+      ],
+      "is_veg": true,
+      "image_url": "/menu-images/penne-arrabbiata.svg"
+    },
+    {
+      "name": "White Sauce Pasta",
+      "category": "Pasta",
+      "description": "Creamy white sauce with garlic, parmesan and herbs.",
+      "emoji": "🍝",
+      "base_price": "320",
+      "display_order": 22,
+      "customization_groups": [
+        {
+          "name": "Pasta Shape",
+          "type": "single",
+          "display_order": 1,
+          "options": [
+            {
+              "code": "white-sauce-pasta-pasta-shape-penne",
+              "label": "Penne",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "white-sauce-pasta-pasta-shape-fusilli",
+              "label": "Fusilli",
+              "price": "0",
+              "display_order": 2
+            },
+            {
+              "code": "white-sauce-pasta-pasta-shape-spaghetti",
+              "label": "Spaghetti",
+              "price": "0",
+              "display_order": 3
+            }
+          ]
+        },
+        {
+          "name": "Portion",
+          "type": "single",
+          "display_order": 2,
+          "options": [
+            {
+              "code": "white-sauce-pasta-portion-regular",
+              "label": "Regular",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "white-sauce-pasta-portion-large",
+              "label": "Large",
+              "price": "120",
+              "display_order": 2
+            }
+          ]
+        },
+        {
+          "name": "Add-ons",
+          "type": "multi",
+          "display_order": 3,
+          "options": [
+            {
+              "code": "white-sauce-pasta-add-ons-grilled-mushrooms",
+              "label": "Grilled mushrooms",
+              "price": "60",
+              "display_order": 1
+            },
+            {
+              "code": "white-sauce-pasta-add-ons-extra-cheese",
+              "label": "Extra cheese",
+              "price": "40",
+              "display_order": 3
+            }
+          ]
+        }
+      ],
+      "is_veg": true,
+      "image_url": "/menu-images/white-sauce-pasta.svg"
+    },
+    {
+      "name": "Pesto Pasta",
+      "category": "Pasta",
+      "description": "Fresh basil pesto tossed with pasta and parmesan.",
+      "emoji": "🌿",
+      "base_price": "300",
+      "display_order": 23,
+      "customization_groups": [
+        {
+          "name": "Pasta Shape",
+          "type": "single",
+          "display_order": 1,
+          "options": [
+            {
+              "code": "pesto-pasta-pasta-shape-penne",
+              "label": "Penne",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "pesto-pasta-pasta-shape-fusilli",
+              "label": "Fusilli",
+              "price": "0",
+              "display_order": 2
+            },
+            {
+              "code": "pesto-pasta-pasta-shape-spaghetti",
+              "label": "Spaghetti",
+              "price": "0",
+              "display_order": 3
+            }
+          ]
+        },
+        {
+          "name": "Portion",
+          "type": "single",
+          "display_order": 2,
+          "options": [
+            {
+              "code": "pesto-pasta-portion-regular",
+              "label": "Regular",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "pesto-pasta-portion-large",
+              "label": "Large",
+              "price": "120",
+              "display_order": 2
+            }
+          ]
+        },
+        {
+          "name": "Add-ons",
+          "type": "multi",
+          "display_order": 3,
+          "options": [
+            {
+              "code": "pesto-pasta-add-ons-sundried-tomatoes",
+              "label": "Sundried tomatoes",
+              "price": "50",
+              "display_order": 1
+            },
+            {
+              "code": "pesto-pasta-add-ons-extra-cheese",
+              "label": "Extra cheese",
+              "price": "40",
+              "display_order": 2
+            }
+          ]
+        }
+      ],
+      "is_veg": true,
+      "image_url": "/menu-images/pesto-pasta.svg"
+    },
+    {
+      "name": "Chocolate Brownie with Ice Cream",
+      "category": "Desserts",
+      "description": "Warm chocolate brownie served with vanilla ice cream.",
+      "emoji": "🍫",
+      "base_price": "220",
+      "display_order": 24,
+      "customization_groups": [
+        {
+          "name": "Serving",
+          "type": "single",
+          "display_order": 1,
+          "options": [
+            {
+              "code": "chocolate-brownie-with-ice-cream-serving-single",
+              "label": "Single",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "chocolate-brownie-with-ice-cream-serving-sharing-2",
+              "label": "Sharing (2)",
+              "price": "120",
+              "display_order": 2
+            }
+          ]
+        },
+        {
+          "name": "Add-ons",
+          "type": "multi",
+          "display_order": 2,
+          "options": [
+            {
+              "code": "chocolate-brownie-with-ice-cream-add-ons-chocolate-sauce",
+              "label": "Chocolate sauce",
+              "price": "25",
+              "display_order": 1
+            },
+            {
+              "code": "chocolate-brownie-with-ice-cream-add-ons-extra-vanilla-scoop",
+              "label": "Extra vanilla scoop",
+              "price": "60",
+              "display_order": 2
+            },
+            {
+              "code": "chocolate-brownie-with-ice-cream-add-ons-nuts",
+              "label": "Nuts",
+              "price": "30",
+              "display_order": 3
+            }
+          ]
+        }
+      ],
+      "is_veg": true,
+      "image_url": "/menu-images/chocolate-brownie-with-ice-cream.svg"
+    },
+    {
+      "name": "New York Cheesecake",
+      "category": "Desserts",
+      "description": "Creamy baked cheesecake on a biscuit base.",
+      "emoji": "🍰",
+      "base_price": "240",
+      "display_order": 25,
+      "customization_groups": [
+        {
+          "name": "Serving",
+          "type": "single",
+          "display_order": 1,
+          "options": [
+            {
+              "code": "new-york-cheesecake-serving-single",
+              "label": "Single",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "new-york-cheesecake-serving-sharing-2",
+              "label": "Sharing (2)",
+              "price": "120",
+              "display_order": 2
+            }
+          ]
+        },
+        {
+          "name": "Topping",
+          "type": "single",
+          "display_order": 2,
+          "options": [
+            {
+              "code": "new-york-cheesecake-topping-berry-compote",
+              "label": "Berry compote",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "new-york-cheesecake-topping-caramel",
+              "label": "Caramel",
+              "price": "0",
+              "display_order": 2
+            },
+            {
+              "code": "new-york-cheesecake-topping-chocolate",
+              "label": "Chocolate",
+              "price": "0",
+              "display_order": 3
+            }
+          ]
+        },
+        {
+          "name": "Add-ons",
+          "type": "multi",
+          "display_order": 3,
+          "options": [
+            {
+              "code": "new-york-cheesecake-add-ons-whipped-cream",
+              "label": "Whipped cream",
+              "price": "30",
+              "display_order": 1
+            },
+            {
+              "code": "new-york-cheesecake-add-ons-ice-cream-scoop",
+              "label": "Ice cream scoop",
+              "price": "60",
+              "display_order": 2
+            }
+          ]
+        }
+      ],
+      "is_veg": true,
+      "image_url": "/menu-images/new-york-cheesecake.svg"
+    },
+    {
+      "name": "Gulab Jamun",
+      "category": "Desserts",
+      "description": "Soft milk-solid dumplings soaked in rose-cardamom syrup.",
+      "emoji": "🍩",
+      "base_price": "120",
+      "display_order": 26,
+      "customization_groups": [
+        {
+          "name": "Quantity",
+          "type": "single",
+          "display_order": 1,
+          "options": [
+            {
+              "code": "gulab-jamun-quantity-2-pcs",
+              "label": "2 pcs",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "gulab-jamun-quantity-4-pcs",
+              "label": "4 pcs",
+              "price": "110",
+              "display_order": 2
+            }
+          ]
+        },
+        {
+          "name": "Add-ons",
+          "type": "multi",
+          "display_order": 2,
+          "options": [
+            {
+              "code": "gulab-jamun-add-ons-rabri",
+              "label": "Rabri",
+              "price": "60",
+              "display_order": 1
+            },
+            {
+              "code": "gulab-jamun-add-ons-ice-cream-scoop",
+              "label": "Ice cream scoop",
+              "price": "60",
+              "display_order": 2
+            }
+          ]
+        }
+      ],
+      "is_veg": true,
+      "image_url": "/menu-images/gulab-jamun.svg"
+    },
+    {
+      "name": "Cold Coffee",
+      "category": "Beverages",
+      "description": "Chilled coffee blended with milk and ice.",
+      "emoji": "☕",
+      "base_price": "180",
+      "display_order": 27,
+      "customization_groups": [
+        {
+          "name": "Size",
+          "type": "single",
+          "display_order": 1,
+          "options": [
+            {
+              "code": "cold-coffee-size-regular",
+              "label": "Regular",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "cold-coffee-size-large",
+              "label": "Large",
+              "price": "40",
+              "display_order": 2
+            }
+          ]
+        },
+        {
+          "name": "Sweetness",
+          "type": "single",
+          "display_order": 2,
+          "options": [
+            {
+              "code": "cold-coffee-sweetness-less-sugar",
+              "label": "Less sugar",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "cold-coffee-sweetness-regular",
+              "label": "Regular",
+              "price": "0",
+              "display_order": 2
+            },
+            {
+              "code": "cold-coffee-sweetness-extra-sweet",
+              "label": "Extra sweet",
+              "price": "0",
+              "display_order": 3
+            }
+          ]
+        },
+        {
+          "name": "Add-ons",
+          "type": "multi",
+          "display_order": 3,
+          "options": [
+            {
+              "code": "cold-coffee-add-ons-extra-espresso-shot",
+              "label": "Extra espresso shot",
+              "price": "45",
+              "display_order": 1
+            },
+            {
+              "code": "cold-coffee-add-ons-ice-cream-scoop",
+              "label": "Ice cream scoop",
+              "price": "60",
+              "display_order": 2
+            },
+            {
+              "code": "cold-coffee-add-ons-oat-milk",
+              "label": "Oat milk",
+              "price": "35",
+              "display_order": 3
+            }
+          ]
+        }
+      ],
+      "is_veg": true,
+      "image_url": "/menu-images/cold-coffee.svg"
+    },
+    {
+      "name": "Mango Lassi",
+      "category": "Beverages",
+      "description": "Thick yoghurt drink blended with Alphonso mango.",
+      "emoji": "🥭",
+      "base_price": "140",
+      "display_order": 28,
+      "customization_groups": [
+        {
+          "name": "Size",
+          "type": "single",
+          "display_order": 1,
+          "options": [
+            {
+              "code": "mango-lassi-size-regular",
+              "label": "Regular",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "mango-lassi-size-large",
+              "label": "Large",
+              "price": "40",
+              "display_order": 2
+            }
+          ]
+        },
+        {
+          "name": "Sugar",
+          "type": "single",
+          "display_order": 2,
+          "options": [
+            {
+              "code": "mango-lassi-sugar-regular",
+              "label": "Regular",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "mango-lassi-sugar-less-sugar",
+              "label": "Less sugar",
+              "price": "0",
+              "display_order": 2
+            }
+          ]
+        },
+        {
+          "name": "Add-ons",
+          "type": "multi",
+          "display_order": 3,
+          "options": [
+            {
+              "code": "mango-lassi-add-ons-dry-fruits",
+              "label": "Dry fruits",
+              "price": "30",
+              "display_order": 1
+            }
+          ]
+        }
+      ],
+      "is_veg": true,
+      "image_url": "/menu-images/mango-lassi.svg"
+    },
+    {
+      "name": "Fresh Lime Soda",
+      "category": "Beverages",
+      "description": "Freshly squeezed lime with soda water.",
+      "emoji": "🍋",
+      "base_price": "90",
+      "display_order": 29,
+      "customization_groups": [
+        {
+          "name": "Size",
+          "type": "single",
+          "display_order": 1,
+          "options": [
+            {
+              "code": "fresh-lime-soda-size-regular",
+              "label": "Regular",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "fresh-lime-soda-size-large",
+              "label": "Large",
+              "price": "30",
+              "display_order": 2
+            }
+          ]
+        },
+        {
+          "name": "Style",
+          "type": "single",
+          "display_order": 2,
+          "options": [
+            {
+              "code": "fresh-lime-soda-style-sweet",
+              "label": "Sweet",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "fresh-lime-soda-style-salted",
+              "label": "Salted",
+              "price": "0",
+              "display_order": 2
+            },
+            {
+              "code": "fresh-lime-soda-style-sweet-salted",
+              "label": "Sweet & salted",
+              "price": "0",
+              "display_order": 3
+            }
+          ]
+        },
+        {
+          "name": "Add-ons",
+          "type": "multi",
+          "display_order": 3,
+          "options": [
+            {
+              "code": "fresh-lime-soda-add-ons-mint",
+              "label": "Mint",
+              "price": "10",
+              "display_order": 1
+            },
+            {
+              "code": "fresh-lime-soda-add-ons-ginger",
+              "label": "Ginger",
+              "price": "10",
+              "display_order": 2
+            }
+          ]
+        }
+      ],
+      "is_veg": true,
+      "image_url": "/menu-images/fresh-lime-soda.svg"
+    },
+    {
+      "name": "Masala Chai",
+      "category": "Beverages",
+      "description": "Milk tea brewed with ginger and cardamom.",
+      "emoji": "🫖",
+      "base_price": "60",
+      "display_order": 30,
+      "customization_groups": [
+        {
+          "name": "Strength",
+          "type": "single",
+          "display_order": 1,
+          "options": [
+            {
+              "code": "masala-chai-strength-regular",
+              "label": "Regular",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "masala-chai-strength-strong",
+              "label": "Strong",
+              "price": "0",
+              "display_order": 2
+            }
+          ]
+        },
+        {
+          "name": "Add-ons",
+          "type": "multi",
+          "display_order": 2,
+          "options": [
+            {
+              "code": "masala-chai-add-ons-extra-ginger",
+              "label": "Extra ginger",
+              "price": "10",
+              "display_order": 1
+            },
+            {
+              "code": "masala-chai-add-ons-extra-sugar",
+              "label": "Extra sugar",
+              "price": "0",
+              "display_order": 2
+            }
+          ]
+        }
+      ],
+      "is_veg": true,
+      "image_url": "/menu-images/masala-chai.svg"
+    },
+    {
+      "name": "Paneer Pesto Panini",
+      "category": "Savory",
+      "description": "Grilled panini with paneer, basil pesto and roasted peppers.",
+      "emoji": "🥪",
+      "base_price": "290",
+      "display_order": 31,
+      "customization_groups": [
+        {
+          "name": "Bread",
+          "type": "single",
+          "display_order": 1,
+          "options": [
+            {
+              "code": "paneer-pesto-panini-bread-sourdough",
+              "label": "Sourdough",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "paneer-pesto-panini-bread-multigrain",
+              "label": "Multigrain",
+              "price": "20",
+              "display_order": 2
+            },
+            {
+              "code": "paneer-pesto-panini-bread-ciabatta",
+              "label": "Ciabatta",
+              "price": "0",
+              "display_order": 3
+            }
+          ]
+        },
+        {
+          "name": "Add-ons",
+          "type": "multi",
+          "display_order": 2,
+          "options": [
+            {
+              "code": "paneer-pesto-panini-add-ons-extra-mozzarella",
+              "label": "Extra mozzarella",
+              "price": "45",
+              "display_order": 1
+            },
+            {
+              "code": "paneer-pesto-panini-add-ons-grilled-veggies",
+              "label": "Grilled veggies",
+              "price": "50",
+              "display_order": 2
+            }
+          ]
+        }
+      ],
+      "is_veg": true,
+      "image_url": "/menu-images/paneer-pesto-panini.svg"
+    },
+    {
+      "name": "Chicken Club Sandwich",
+      "category": "Savory",
+      "description": "Triple-decker sandwich with grilled chicken, egg, lettuce and tomato.",
+      "emoji": "🥪",
+      "base_price": "340",
+      "display_order": 32,
+      "customization_groups": [
+        {
+          "name": "Bread",
+          "type": "single",
+          "display_order": 1,
+          "options": [
+            {
+              "code": "chicken-club-sandwich-bread-sourdough",
+              "label": "Sourdough",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "chicken-club-sandwich-bread-multigrain",
+              "label": "Multigrain",
+              "price": "20",
+              "display_order": 2
+            },
+            {
+              "code": "chicken-club-sandwich-bread-ciabatta",
+              "label": "Ciabatta",
+              "price": "0",
+              "display_order": 3
+            }
+          ]
+        },
+        {
+          "name": "Toast",
+          "type": "single",
+          "display_order": 2,
+          "options": [
+            {
+              "code": "chicken-club-sandwich-toast-light-toast",
+              "label": "Light toast",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "chicken-club-sandwich-toast-crisp-toast",
+              "label": "Crisp toast",
+              "price": "0",
+              "display_order": 2
+            }
+          ]
+        },
+        {
+          "name": "Add-ons",
+          "type": "multi",
+          "display_order": 3,
+          "options": [
+            {
+              "code": "chicken-club-sandwich-add-ons-extra-chicken",
+              "label": "Extra chicken",
+              "price": "90",
+              "display_order": 1
+            },
+            {
+              "code": "chicken-club-sandwich-add-ons-fried-egg",
+              "label": "Fried egg",
+              "price": "30",
+              "display_order": 2
+            },
+            {
+              "code": "chicken-club-sandwich-add-ons-extra-mozzarella",
+              "label": "Extra mozzarella",
+              "price": "45",
+              "display_order": 3
+            }
+          ]
+        }
+      ],
+      "is_veg": false,
+      "image_url": "/menu-images/chicken-club-sandwich.svg"
+    },
+    {
+      "name": "Veg Cheese Toastie",
+      "category": "Savory",
+      "description": "Golden toasted bread with melted cheese and sweet corn.",
+      "emoji": "🧀",
+      "base_price": "210",
+      "display_order": 33,
+      "customization_groups": [
+        {
+          "name": "Bread",
+          "type": "single",
+          "display_order": 1,
+          "options": [
+            {
+              "code": "veg-cheese-toastie-bread-white",
+              "label": "White",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "veg-cheese-toastie-bread-brown",
+              "label": "Brown",
+              "price": "0",
+              "display_order": 2
+            },
+            {
+              "code": "veg-cheese-toastie-bread-multigrain",
+              "label": "Multigrain",
+              "price": "15",
+              "display_order": 3
+            }
+          ]
+        },
+        {
+          "name": "Add-ons",
+          "type": "multi",
+          "display_order": 2,
+          "options": [
+            {
+              "code": "veg-cheese-toastie-add-ons-extra-cheese",
+              "label": "Extra cheese",
+              "price": "40",
+              "display_order": 1
+            },
+            {
+              "code": "veg-cheese-toastie-add-ons-sweet-corn",
+              "label": "Sweet corn",
+              "price": "25",
+              "display_order": 2
+            },
+            {
+              "code": "veg-cheese-toastie-add-ons-jalape-os",
+              "label": "Jalapeños",
+              "price": "20",
+              "display_order": 3
+            }
+          ]
+        }
+      ],
+      "is_veg": true,
+      "image_url": "/menu-images/veg-cheese-toastie.svg"
+    },
+    {
+      "name": "Almond Croissant",
+      "category": "Bakery",
+      "description": "Buttery croissant with almond frangipane and toasted almonds.",
+      "emoji": "🥐",
+      "base_price": "230",
+      "display_order": 34,
+      "customization_groups": [
+        {
+          "name": "Serving",
+          "type": "single",
+          "display_order": 1,
+          "options": [
+            {
+              "code": "almond-croissant-serving-served-warm",
+              "label": "Served warm",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "almond-croissant-serving-room-temperature",
+              "label": "Room temperature",
+              "price": "0",
+              "display_order": 2
+            }
+          ]
+        },
+        {
+          "name": "Add-ons",
+          "type": "multi",
+          "display_order": 2,
+          "options": [
+            {
+              "code": "almond-croissant-add-ons-extra-almond-frangipane",
+              "label": "Extra almond frangipane",
+              "price": "40",
+              "display_order": 1
+            },
+            {
+              "code": "almond-croissant-add-ons-vanilla-gelato-scoop",
+              "label": "Vanilla gelato scoop",
+              "price": "70",
+              "display_order": 2
+            }
+          ]
+        }
+      ],
+      "is_veg": true,
+      "image_url": "/menu-images/almond-croissant.svg"
+    },
+    {
+      "name": "Blueberry Muffin",
+      "category": "Bakery",
+      "description": "Soft muffin studded with wild blueberries.",
+      "emoji": "🧁",
+      "base_price": "150",
+      "display_order": 35,
+      "customization_groups": [
+        {
+          "name": "Quantity",
+          "type": "single",
+          "display_order": 1,
+          "options": [
+            {
+              "code": "blueberry-muffin-quantity-1-piece",
+              "label": "1 piece",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "blueberry-muffin-quantity-2-pieces",
+              "label": "2 pieces",
+              "price": "140",
+              "display_order": 2
+            }
+          ]
+        },
+        {
+          "name": "Add-ons",
+          "type": "multi",
+          "display_order": 2,
+          "options": [
+            {
+              "code": "blueberry-muffin-add-ons-butter",
+              "label": "Butter",
+              "price": "15",
+              "display_order": 1
+            },
+            {
+              "code": "blueberry-muffin-add-ons-cream-cheese-dip",
+              "label": "Cream cheese dip",
+              "price": "40",
+              "display_order": 2
+            }
+          ]
+        }
+      ],
+      "is_veg": true,
+      "image_url": "/menu-images/blueberry-muffin.svg"
+    },
+    {
+      "name": "Chocolate Chip Cookie",
+      "category": "Bakery",
+      "description": "Crisp-edged cookie loaded with dark chocolate chips.",
+      "emoji": "🍪",
+      "base_price": "110",
+      "display_order": 36,
+      "customization_groups": [
+        {
+          "name": "Quantity",
+          "type": "single",
+          "display_order": 1,
+          "options": [
+            {
+              "code": "chocolate-chip-cookie-quantity-1-piece",
+              "label": "1 piece",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "chocolate-chip-cookie-quantity-pack-of-4",
+              "label": "Pack of 4",
+              "price": "250",
+              "display_order": 2
+            }
+          ]
+        },
+        {
+          "name": "Add-ons",
+          "type": "multi",
+          "display_order": 2,
+          "options": [
+            {
+              "code": "chocolate-chip-cookie-add-ons-vanilla-ice-cream-scoop",
+              "label": "Vanilla ice cream scoop",
+              "price": "60",
+              "display_order": 1
+            },
+            {
+              "code": "chocolate-chip-cookie-add-ons-chocolate-drizzle",
+              "label": "Chocolate drizzle",
+              "price": "25",
+              "display_order": 2
+            }
+          ]
+        }
+      ],
+      "is_veg": true,
+      "image_url": "/menu-images/chocolate-chip-cookie.svg"
+    },
+    {
+      "name": "Veg Biryani",
+      "category": "Main Course",
+      "description": "Basmati rice layered with spiced vegetables and saffron.",
+      "emoji": "🍚",
+      "base_price": "240",
+      "display_order": 37,
+      "customization_groups": [
+        {
+          "name": "Spice Level",
+          "type": "single",
+          "display_order": 1,
+          "options": [
+            {
+              "code": "veg-biryani-spice-level-mild",
+              "label": "Mild",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "veg-biryani-spice-level-medium",
+              "label": "Medium",
+              "price": "0",
+              "display_order": 2
+            },
+            {
+              "code": "veg-biryani-spice-level-spicy",
+              "label": "Spicy",
+              "price": "0",
+              "display_order": 3
+            }
+          ]
+        },
+        {
+          "name": "Portion",
+          "type": "single",
+          "display_order": 2,
+          "options": [
+            {
+              "code": "veg-biryani-portion-regular",
+              "label": "Regular",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "veg-biryani-portion-large",
+              "label": "Large",
+              "price": "140",
+              "display_order": 2
+            }
+          ]
+        },
+        {
+          "name": "Add-ons",
+          "type": "multi",
+          "display_order": 3,
+          "options": [
+            {
+              "code": "veg-biryani-add-ons-raita",
+              "label": "Raita",
+              "price": "25",
+              "display_order": 1
+            },
+            {
+              "code": "veg-biryani-add-ons-extra-gravy",
+              "label": "Extra gravy",
+              "price": "50",
+              "display_order": 2
+            },
+            {
+              "code": "veg-biryani-add-ons-mixed-pickle",
+              "label": "Mixed pickle",
+              "price": "10",
+              "display_order": 3
+            }
+          ]
+        }
+      ],
+      "is_veg": true,
+      "image_url": "/menu-images/veg-biryani.svg"
+    },
+    {
+      "name": "Chicken Biryani",
+      "category": "Main Course",
+      "description": "Dum-cooked basmati with tender chicken and fried onions.",
+      "emoji": "🍗",
+      "base_price": "320",
+      "display_order": 38,
+      "customization_groups": [
+        {
+          "name": "Spice Level",
+          "type": "single",
+          "display_order": 1,
+          "options": [
+            {
+              "code": "chicken-biryani-spice-level-mild",
+              "label": "Mild",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "chicken-biryani-spice-level-medium",
+              "label": "Medium",
+              "price": "0",
+              "display_order": 2
+            },
+            {
+              "code": "chicken-biryani-spice-level-spicy",
+              "label": "Spicy",
+              "price": "0",
+              "display_order": 3
+            }
+          ]
+        },
+        {
+          "name": "Portion",
+          "type": "single",
+          "display_order": 2,
+          "options": [
+            {
+              "code": "chicken-biryani-portion-regular",
+              "label": "Regular",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "chicken-biryani-portion-large",
+              "label": "Large",
+              "price": "140",
+              "display_order": 2
+            }
+          ]
+        },
+        {
+          "name": "Add-ons",
+          "type": "multi",
+          "display_order": 3,
+          "options": [
+            {
+              "code": "chicken-biryani-add-ons-extra-chicken",
+              "label": "Extra chicken",
+              "price": "120",
+              "display_order": 1
+            },
+            {
+              "code": "chicken-biryani-add-ons-raita",
+              "label": "Raita",
+              "price": "25",
+              "display_order": 2
+            },
+            {
+              "code": "chicken-biryani-add-ons-boiled-egg",
+              "label": "Boiled egg",
+              "price": "30",
+              "display_order": 3
+            }
+          ]
+        }
+      ],
+      "is_veg": false,
+      "image_url": "/menu-images/chicken-biryani.svg"
+    },
+    {
+      "name": "Jeera Rice",
+      "category": "Main Course",
+      "description": "Basmati rice tempered with cumin and ghee.",
+      "emoji": "🍚",
+      "base_price": "150",
+      "display_order": 39,
+      "customization_groups": [
+        {
+          "name": "Portion",
+          "type": "single",
+          "display_order": 1,
+          "options": [
+            {
+              "code": "jeera-rice-portion-regular",
+              "label": "Regular",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "jeera-rice-portion-large",
+              "label": "Large",
+              "price": "60",
+              "display_order": 2
+            }
+          ]
+        },
+        {
+          "name": "Add-ons",
+          "type": "multi",
+          "display_order": 2,
+          "options": [
+            {
+              "code": "jeera-rice-add-ons-ghee",
+              "label": "Ghee",
+              "price": "20",
+              "display_order": 1
+            },
+            {
+              "code": "jeera-rice-add-ons-papad",
+              "label": "Papad",
+              "price": "15",
+              "display_order": 2
+            }
+          ]
+        }
+      ],
+      "is_veg": true,
+      "image_url": "/menu-images/jeera-rice.svg"
+    },
+    {
+      "name": "Veg Fried Rice",
+      "category": "Main Course",
+      "description": "Wok-tossed rice with vegetables and soy-garlic sauce.",
+      "emoji": "🥡",
+      "base_price": "200",
+      "display_order": 40,
+      "customization_groups": [
+        {
+          "name": "Spice Level",
+          "type": "single",
+          "display_order": 1,
+          "options": [
+            {
+              "code": "veg-fried-rice-spice-level-mild",
+              "label": "Mild",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "veg-fried-rice-spice-level-medium",
+              "label": "Medium",
+              "price": "0",
+              "display_order": 2
+            },
+            {
+              "code": "veg-fried-rice-spice-level-spicy",
+              "label": "Spicy",
+              "price": "0",
+              "display_order": 3
+            }
+          ]
+        },
+        {
+          "name": "Portion",
+          "type": "single",
+          "display_order": 2,
+          "options": [
+            {
+              "code": "veg-fried-rice-portion-regular",
+              "label": "Regular",
+              "price": "0",
+              "display_order": 1
+            },
+            {
+              "code": "veg-fried-rice-portion-large",
+              "label": "Large",
+              "price": "140",
+              "display_order": 2
+            }
+          ]
+        },
+        {
+          "name": "Add-ons",
+          "type": "multi",
+          "display_order": 3,
+          "options": [
+            {
+              "code": "veg-fried-rice-add-ons-paneer-cubes",
+              "label": "Paneer cubes",
+              "price": "60",
+              "display_order": 1
+            },
+            {
+              "code": "veg-fried-rice-add-ons-extra-sauce",
+              "label": "Extra sauce",
+              "price": "10",
+              "display_order": 2
+            }
+          ]
+        }
+      ],
+      "is_veg": true,
+      "image_url": "/menu-images/veg-fried-rice.svg"
+    }
+  ],
+  "promo_codes": [
+    {
+      "code": "LUX10",
+      "description": "10% off on orders above ₹300",
+      "discount_type": "PERCENT",
+      "value": "10",
+      "min_order": "300"
+    },
+    {
+      "code": "CAFE50",
+      "description": "Flat ₹50 off on orders above ₹250",
+      "discount_type": "FLAT",
+      "value": "50",
+      "min_order": "250"
+    },
+    {
+      "code": "FREEDEL",
+      "description": "Free delivery on orders above ₹500",
+      "discount_type": "FREE_DELIVERY",
+      "value": "0",
+      "min_order": "500"
+    },
+    {
+      "code": "LUX200",
+      "description": "Flat ₹200 off on orders above ₹1000",
+      "discount_type": "FLAT",
+      "value": "200",
+      "min_order": "1000"
+    }
+  ],
+  "delivery_instruction_chips": [
+    "Leave at door",
+    "Ring the bell once",
+    "Call on arrival",
+    "No cutlery needed"
+  ],
+  "cancellation_reasons": [
+    "Ordered by mistake",
+    "Want to change items or customizations",
+    "Selected wrong delivery address",
+    "Delivery taking too long"
+  ]
+}

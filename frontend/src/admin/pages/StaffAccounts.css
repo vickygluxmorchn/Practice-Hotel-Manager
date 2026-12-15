@@ -1,0 +1,11 @@
+.staff-page label { display: grid; gap: 6px; font-size: 14px; font-weight: 600; color: #1c1c1c; }
+.staff-page input { padding: 10px 12px; border-radius: 10px; border: 1px solid #5b4a33; background: #fffdf8; color: #1c1c1c; font: inherit; min-height: 42px; }
+.staff-page input:focus { outline: 2px solid #d9a441; outline-offset: 1px; }
+.staff-page button { padding: 10px 14px; border-radius: 10px; border: 1px solid #5b4a33; background: #fffdf8; color: #1c1c1c; font: inherit; font-weight: 600; cursor: pointer; }
+.staff-page button[type="submit"] { background: #d9a441; color: #1c1c1c; border: 0; }
+.staff-page button:disabled { opacity: .5; cursor: default; }
+.staff-page table { font-size: 14px; }
+.staff-page th, .staff-page td { padding: 10px 8px; border-bottom: 1px solid #3a2f22; color: #1c1c1c; }
+.staff-page h3 { margin: 0 0 12px; }
+.staff-page section { background: #fffdf8; border: 1px solid #3a2f22; border-radius: 16px; padding: 18px; }
+.staff-page form { max-width: 460px; }
